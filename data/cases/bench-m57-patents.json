@@ -1,0 +1,1001 @@
+{
+  "case_id": "bench-m57-patents",
+  "path": "bench-m57-patents",
+  "manifest": {
+    "file": "m57-patents-http.pcap",
+    "size_bytes": 217734,
+    "format": "pcap",
+    "packets": 227,
+    "first_utc": "2009-11-19T02:14:17.710021Z",
+    "last_utc": "2009-11-19T02:14:23.333249Z",
+    "clock_offset_sec": 25200,
+    "has_keylog": false,
+    "keylog_source": "none",
+    "extractor_engine": "python-fallback",
+    "evidence_sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894"
+  },
+  "integrity": {
+    "status": "LULUS",
+    "entries": 20,
+    "files_checked": 17,
+    "head": "3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+    "problems": [],
+    "warnings": [],
+    "closed": true,
+    "has_custody": true
+  },
+  "custody": [
+    {
+      "action": "evidence_registered",
+      "detail": "pcap",
+      "entry_hash": "ddc4dc4972db906bdee2f2a72c274e5a133b871b56ba578858d527c8884e6401",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.944Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "dc62de881f2acc7e4a3733d793da4b04c64296899c548605dce2c97a1491892f",
+      "module": "collect",
+      "path": "working/evidence.pcap",
+      "prev_hash": "696b435fcc526f6fbdcbb811b39a6db5dcc7abcd6c2d11e8f0b05e4c340d2173",
+      "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.958Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "90eea09f614bbf8f15d0467441a676873c163af32c1b93bd3c9702dc0284fa8a",
+      "module": "collect",
+      "path": "manifest.json",
+      "prev_hash": "75ffc443c02111630b9cbc991602d1345f746453a684a29bbbc48e62129551f8",
+      "sha256": "1bf7844355b85a23413b94f48dc1309ef9d059afd65d4319609a629c73062330",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.962Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "0d57ff5577acc98a321a4e68089eac61f8fa30593a11134f68800f8dd0990be8",
+      "module": "extract",
+      "path": "zeek/conn.log",
+      "prev_hash": "ac5d0bb0fe731aaad8acc83dcfa5e11d8c2b6d913a5a8a17fd36fdf7265a5957",
+      "sha256": "1c151bc51b8dabd455385ba300481f5c8fea88cf9ccd9265742fe0b00a6bf421",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.992Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "428ad59480744b9d8de5aa4502774e9d9fba8227cf38c135e3aac425cc6899af",
+      "module": "extract",
+      "path": "zeek/dns.log",
+      "prev_hash": "7f2de7e50d8682b14f3791f6db245ac24e71f1b1cd771e40f5b2356f2f748459",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.994Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "0a1de2622ffc015b218901e05cad2d18c8942e27976df7a06a69f10253380e87",
+      "module": "extract",
+      "path": "zeek/files.log",
+      "prev_hash": "416a42e016ce0d9bbb8ead7646e6dbd6b05bce27353c2379428002ac6c5b5871",
+      "sha256": "bfc16b462a58ba80c20fb6728d7461c3cdb438ef3226aa95ea06cff04fe53307",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.005Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "4361047791c287ccc9793eda35cd9533b66daddd454f24d6945a94a2712af355",
+      "module": "extract",
+      "path": "zeek/http.log",
+      "prev_hash": "f5c57e1f3510750ce5e471bd3205c4485b9e90ab6498de2b7310cf9bb2042a61",
+      "sha256": "683598110720b1227ee70ccdd98f129bfa7d89df2068b9e4e54e5225e7570693",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.018Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "221cdc004e5613e828d92ecc3b166e49610a56ed916d20890f872ecf17d23d92",
+      "module": "extract",
+      "path": "zeek/ssl.log",
+      "prev_hash": "ffc0d04d6c41cd3018982ce51ed76d699365ee55acfb75b7968d760621d1124c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.019Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "f7575dd605d0aba5c51f8064c3bf3c1fd974854cf0daff5c59ce9469e029668f",
+      "module": "extract",
+      "path": "hosts.json",
+      "prev_hash": "457ae9c371af7e0e294aa6023e35610abeb976f1d00d9365230e2762e55e73b2",
+      "sha256": "da002338e6829996f0a638c547f7d16eb2b98290e3fbf7fe82933c62be2bf9dd",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.034Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "dc5d11377f57a61682560edcb96cd829c753e19b76c83e5bae12df0217e4de35",
+      "module": "extract",
+      "path": "http_objects/FsjohGIt3Yrp3nL07o.bin.quarantine",
+      "prev_hash": "c8d26b1961713cb9b09d9dc10023941c573d4f15f651f186e5cc439b9e3398b3",
+      "sha256": "43193538d092254266211b56d2c85092e69cb711dc1c4f017033685697777b76",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.048Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "2499dae80878f071314b722c2d6d12513bbccec5aee4934d06d969fab9a9026d",
+      "module": "extract",
+      "path": "http_objects/index.json",
+      "prev_hash": "cea001f9aaba7d9fcdafaa192ec59df28b87dc9021b0b767dfde4943fd1445cc",
+      "sha256": "3a78431797ad222bf029409bd827e0e13a2bb561df055e5c88092caca60c7537",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.061Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "a5ff37dd0ecbebcdcb34ffbc09f717b5fa34f5638036585cb0b63cbcf4c18175",
+      "module": "extract",
+      "path": "packets.sqlite",
+      "prev_hash": "faa2743e4d21c067976429346a8c85d81785b9da647f093680f352b37a8f90aa",
+      "sha256": "e14f3b6e2c42388605a28db572874605f9d89c983ca34f5b3b78b7310033b5a9",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.064Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "bd5d754c9b7b2af75ad6cf181b321c5730a59a0ac2347f42f63d7ef9595ea840",
+      "module": "extract",
+      "path": "manifest.json",
+      "prev_hash": "f3f5ee76cbfbfc8b5261a664f1394f3f7b3c4c8966b4ddcf84a9555afd8170b1",
+      "sha256": "7cf2761cac5110037fe9160eeefc3d4faca5794a55e1ff2a8a1412fc349f93d2",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:38.067Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "bb2bcf99ec6212de69577e6f5f83e11b23b4499ce440a862cb9f162edca1baeb",
+      "module": "detect",
+      "path": "alerts.json",
+      "prev_hash": "fb3eccb86d2c52d7a97192a9ac7e566c1c0b7f72653df1d0b5946d05d6b7db68",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.072Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "75e62731b43bc4b5eed1291830bc6af49da720ef51e1503c06c8c0b7fc6ec8ce",
+      "module": "agent",
+      "path": "agent_trace.jsonl",
+      "prev_hash": "a2e8804bd490f3c859c00cf7208ba811f20355e497addf07a35dd2605d2459de",
+      "sha256": "5ec34dc5549201a427b333975344e314abcc86e51a6ae19da6a497fe446fd47a",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.104Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "0af4eb3280457ec0ce35aa6c34a8343b978d3f1b44238c95942345c3c4c8c14d",
+      "module": "agent",
+      "path": "agent_findings.json",
+      "prev_hash": "8eb92d45d84472c4f85330b93a05bef447894816ddf506dfbbf47efb0c61171f",
+      "sha256": "a3d4c2d8556da4f0d4ae32fb7d63d48bd7f8bcea879cabea058e2eb951bf5015",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.122Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "41f55279dea861c20e22467b7f5e0b19df8fccea7fdfda5e1097f663cd3c309a",
+      "module": "report",
+      "path": "timeline.html",
+      "prev_hash": "34ed0ee2b6d650d3638dde4f3ef5549acd60f5c5283b66b65b08e0001756136c",
+      "sha256": "21623ab7250851bee5d7b46bf20d9d7642987d86a5e25c6885994b1d630f776f",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.231Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "88e092322b9c7ce8e69bc1284077b4a972d789338f08ce78b30be36998d94558",
+      "module": "report",
+      "path": "report.pdf",
+      "prev_hash": "b0c5947b5868f671a6fc2f3f7553181384935fb0b08dfb13808e9fa3e2fdae1c",
+      "sha256": "c5a56ad10007977d0f365af15cd2e8420833dad198496f40063a5b367991c568",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.251Z"
+    },
+    {
+      "action": "evidence_rechecked",
+      "detail": null,
+      "entry_hash": "1cd8ebf8ed1d8a124357e4d2717909eb15e2f69cccb21510a89e8cda3748077c",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
+      "prev_hash": "a097a519866434829c5472fe5562d2c95473acd7f0e7d5caed2285011e5a3238",
+      "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.252Z"
+    },
+    {
+      "action": "case_closed",
+      "detail": null,
+      "entry_hash": "b2950c6637833234d1e84ece1b645f56a5723e22a1230f6839901c859c6a2a41",
+      "module": "protect",
+      "path": null,
+      "prev_hash": "a80be1cbd9d19530a8fa4a258b64298108a5e8575b2ad8464b29c788e8c6def9",
+      "sha256": null,
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:38.252Z"
+    }
+  ],
+  "extract": {
+    "engine": "python-fallback",
+    "zeek_counts": {
+      "conn": 1,
+      "dns": 0,
+      "files": 1,
+      "http": 6,
+      "ssl": 0
+    },
+    "zeek_samples": {
+      "conn": [
+        {
+          "ts": 1258596857.710021,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "proto": "tcp",
+          "duration": 5.623228,
+          "orig_bytes": 3352,
+          "resp_bytes": 197858,
+          "conn_state": "RSTO",
+          "service": "http"
+        }
+      ],
+      "dns": [],
+      "files": [
+        {
+          "ts": 1258596857.903445,
+          "fuid": "FsjohGIt3Yrp3nL07o",
+          "tx_hosts": [
+            "208.111.129.62"
+          ],
+          "rx_hosts": [
+            "192.168.1.105"
+          ],
+          "conn_uids": [
+            "COjI3ZeGStTFomPaNA"
+          ],
+          "source": "HTTP",
+          "mime_type": "multipart/byteranges",
+          "filename": "windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
+          "seen_bytes": 14576,
+          "sha256": "43193538d092254266211b56d2c85092e69cb711dc1c4f017033685697777b76"
+        }
+      ],
+      "http": [
+        {
+          "ts": 1258596857.806712,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "download.windowsupdate.com",
+          "uri": "/msdownload/update/software/secu/2009/07/windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
+          "user_agent": "Microsoft BITS/7.0",
+          "request_body_len": 0,
+          "status_code": 206,
+          "resp_fuids": [
+            "FsjohGIt3Yrp3nL07o"
+          ]
+        },
+        {
+          "ts": 1258596857.806713,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "download.windowsupdate.com",
+          "uri": "/msdownload/update/software/secu/2009/07/windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
+          "user_agent": "Microsoft BITS/7.0",
+          "request_body_len": 0,
+          "status_code": 0,
+          "resp_fuids": []
+        },
+        {
+          "ts": 1258596858.313643,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "download.windowsupdate.com",
+          "uri": "/msdownload/update/software/secu/2009/08/windows6.0-kb967723-x86_16e93210ffe3ebc84c10663eb438a1c6a378c840.psf",
+          "user_agent": "Microsoft BITS/7.0",
+          "request_body_len": 0,
+          "status_code": 0,
+          "resp_fuids": []
+        },
+        {
+          "ts": 1258596858.313645,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "download.windowsupdate.com",
+          "uri": "/msdownload/update/software/secu/2009/08/windows6.0-kb967723-x86_16e93210ffe3ebc84c10663eb438a1c6a378c840.psf",
+          "user_agent": "Microsoft BITS/7.0",
+          "request_body_len": 0,
+          "status_code": 0,
+          "resp_fuids": []
+        },
+        {
+          "ts": 1258596858.69915,
+          "uid": "COjI3ZeGStTFomPaNA",
+          "id.orig_h": "192.168.1.105",
+          "id.orig_p": 49583,
+          "id.resp_h": "208.111.129.62",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "download.windowsupdate.com",
+          "uri": "/msdownload/update/software/secu/2009/09/windows6.0-kb974455-x86_9aaeb6b9d0769b3dd3e6f4a5e1440a6cd223674c.psf",
+          "user_agent": "Microsoft BITS/7.0",
+          "request_body_len": 0,
+          "status_code": 0,
+          "resp_fuids": []
+        }
+      ],
+      "ssl": []
+    },
+    "hosts": [
+      {
+        "ip": "192.168.1.105",
+        "hostname": "",
+        "mac": "00:08:74:38:01:b4",
+        "role": "local_host",
+        "user_agents": [
+          "Microsoft BITS/7.0"
+        ],
+        "alerts": 0
+      },
+      {
+        "ip": "208.111.129.62",
+        "hostname": "",
+        "mac": "00:19:e3:e7:5d:23",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      }
+    ],
+    "http_objects": [
+      {
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "sha256": "43193538d092254266211b56d2c85092e69cb711dc1c4f017033685697777b76",
+        "filename": "windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
+        "quarantine_file": "FsjohGIt3Yrp3nL07o.bin.quarantine",
+        "mime_type": "multipart/byteranges",
+        "size_bytes": 14576,
+        "uri": "/msdownload/update/software/secu/2009/07/windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
+        "decrypted_tls": false
+      }
+    ],
+    "packet_count": 227,
+    "sample_packets": [
+      {
+        "frame_number": 1,
+        "ts_utc": "2009-11-19T02:14:17.710021Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 2,
+        "ts_utc": "2009-11-19T02:14:17.710022Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 3,
+        "ts_utc": "2009-11-19T02:14:17.806253Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 4,
+        "ts_utc": "2009-11-19T02:14:17.806254Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 5,
+        "ts_utc": "2009-11-19T02:14:17.806472Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 6,
+        "ts_utc": "2009-11-19T02:14:17.806712Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 7,
+        "ts_utc": "2009-11-19T02:14:17.806713Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 8,
+        "ts_utc": "2009-11-19T02:14:17.902458Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 9,
+        "ts_utc": "2009-11-19T02:14:17.902459Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 10,
+        "ts_utc": "2009-11-19T02:14:17.902714Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 11,
+        "ts_utc": "2009-11-19T02:14:17.902715Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 12,
+        "ts_utc": "2009-11-19T02:14:17.903445Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 13,
+        "ts_utc": "2009-11-19T02:14:17.903446Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 14,
+        "ts_utc": "2009-11-19T02:14:17.903455Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 15,
+        "ts_utc": "2009-11-19T02:14:17.903457Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 16,
+        "ts_utc": "2009-11-19T02:14:17.903649Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 17,
+        "ts_utc": "2009-11-19T02:14:17.903650Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 18,
+        "ts_utc": "2009-11-19T02:14:17.999635Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 19,
+        "ts_utc": "2009-11-19T02:14:17.999637Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 20,
+        "ts_utc": "2009-11-19T02:14:17.999645Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 21,
+        "ts_utc": "2009-11-19T02:14:17.999647Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 22,
+        "ts_utc": "2009-11-19T02:14:17.999841Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 23,
+        "ts_utc": "2009-11-19T02:14:17.999842Z",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "208.111.129.62",
+        "src_port": 49583,
+        "dst_port": 80,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:08:74:38:01:b4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 24,
+        "ts_utc": "2009-11-19T02:14:17.999893Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 25,
+        "ts_utc": "2009-11-19T02:14:17.999895Z",
+        "src_ip": "208.111.129.62",
+        "dst_ip": "192.168.1.105",
+        "src_port": 80,
+        "dst_port": 49583,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "COjI3ZeGStTFomPaNA",
+        "src_mac": "00:19:e3:e7:5d:23",
+        "nbns_name": null,
+        "kerberos_client": null
+      }
+    ]
+  },
+  "alerts": [],
+  "agent": {
+    "available": true,
+    "mode": "off",
+    "requested_mode": "off",
+    "status": "Tidak ada alert.",
+    "truncated": false,
+    "tool_calls": 1,
+    "handoff_verified": true,
+    "handoff_error": null,
+    "verified_count": 0,
+    "rejected_count": 0,
+    "findings": [],
+    "trace": [
+      {
+        "event": "tool",
+        "step": 1,
+        "ts_utc": "2026-12-17T14:41:38.086598Z",
+        "tool": "query_alerts",
+        "args": {
+          "limit": 100
+        },
+        "status": "ok",
+        "count": 0
+      },
+      {
+        "event": "finish",
+        "ts_utc": "2026-12-17T14:41:38.086598Z",
+        "mode": "off",
+        "status": "Tidak ada alert.",
+        "verified": 0,
+        "rejected": 0
+      }
+    ],
+    "trace_count": 2,
+    "trace_sha256": "5ec34dc5549201a427b333975344e314abcc86e51a6ae19da6a497fe446fd47a",
+    "inference": []
+  },
+  "report": {
+    "has_html": true,
+    "has_pdf": true,
+    "html_url": "./artifacts/bench-m57-patents/timeline.html",
+    "pdf_url": "./artifacts/bench-m57-patents/report.pdf"
+  },
+  "azure_meta": null,
+  "nodes": [
+    {
+      "id": "collect",
+      "step": "1",
+      "title": "Collect",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "227 paket",
+      "subtitle": "m57-patents-http.pcap"
+    },
+    {
+      "id": "protect",
+      "step": "2",
+      "title": "Protect",
+      "owner": "Nisrina",
+      "status": "pass",
+      "badge": "LULUS",
+      "metric": "20 entri",
+      "subtitle": "17 berkas dicek"
+    },
+    {
+      "id": "extract",
+      "step": "3",
+      "title": "Extract",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "8 log Zeek",
+      "subtitle": "2 host, 1 objek HTTP"
+    },
+    {
+      "id": "detect",
+      "step": "4",
+      "title": "Detect",
+      "owner": "Oscar",
+      "status": "done",
+      "badge": "0 ALERT",
+      "metric": "0 teknik ATT&CK",
+      "subtitle": "Tidak ada temuan"
+    },
+    {
+      "id": "agent",
+      "step": "5b",
+      "title": "Triage & Verifier",
+      "owner": "Arya",
+      "status": "pass",
+      "badge": "TERVERIFIKASI",
+      "metric": "0 lulus / 0 ditolak",
+      "subtitle": "Mode: off"
+    },
+    {
+      "id": "report",
+      "step": "5",
+      "title": "Report",
+      "owner": "Nisrina",
+      "status": "done",
+      "badge": "PDF & HTML",
+      "metric": "timeline.html + report.pdf",
+      "subtitle": "Siap dibuka luring"
+    },
+    {
+      "id": "azure",
+      "step": "Cloud",
+      "title": "Azure Vault",
+      "owner": "Atha / Tim",
+      "status": "idle",
+      "badge": "LOKAL SAJA",
+      "metric": "stnfpkel3ev1212",
+      "subtitle": "Kasus lokal"
+    }
+  ],
+  "terminal_views": {
+    "collect": {
+      "title": "1. Collect (Akuisisi PCAP & Manifest)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb submit m57-patents-http.pcap --case bench-m57-patents",
+      "local_cmd": "python -m nfp run --pcap m57-patents-http.pcap --out cases/bench-m57-patents",
+      "output_lines": [
+        "file             : m57-patents-http.pcap",
+        "format           : pcap (217734 bytes)",
+        "packets          : 227",
+        "window_utc       : 2009-11-19T02:14:17.710021Z .. 2009-11-19T02:14:23.333249Z",
+        "keylog_source    : none",
+        "extractor_engine : python-fallback",
+        "evidence_sha256  : 958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894"
+      ]
+    },
+    "protect": {
+      "title": "2. Protect (Verifikasi Rantai SHA-256 RFC 3227)",
+      "shell_label": "wb-arya@rg-nfp-app | custody",
+      "azure_cmd": "wb verify bench-m57-patents",
+      "local_cmd": "python -m nfp verify --case cases/bench-m57-patents --head 3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+      "output_lines": [
+        "Kasus        : cases/bench-m57-patents",
+        "Entri log    : 20",
+        "Berkas dicek : 17",
+        "Hash akhir   : 3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+        "STATUS       : LULUS (case_closed)",
+        "",
+        "# --- Tail custody.jsonl ---",
+        "2026-12-17T14:41:38.104Z | artifact_registered  | agent    | agent_trace.jsonl",
+        "2026-12-17T14:41:38.122Z | artifact_registered  | agent    | agent_findings.json",
+        "2026-12-17T14:41:38.231Z | artifact_registered  | report   | timeline.html",
+        "2026-12-17T14:41:38.251Z | artifact_registered  | report   | report.pdf",
+        "2026-12-17T14:41:38.252Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
+        "2026-12-17T14:41:38.252Z | case_closed          | protect  | -"
+      ]
+    },
+    "extract": {
+      "title": "3. Extract (Zeek + tshark + SQLite)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb replay bench-m57-patents",
+      "local_cmd": "python -m nfp run --pcap m57-patents-http.pcap --out cases/bench-m57-patents --engine auto",
+      "output_lines": [
+        "engine           : python-fallback",
+        "zeek/conn.log : 1 rows",
+        "zeek/dns.log : 0 rows",
+        "zeek/files.log : 1 rows",
+        "zeek/http.log : 6 rows",
+        "zeek/ssl.log : 0 rows",
+        "hosts.json       : 2 hosts",
+        "http_objects     : 1 quarantined files",
+        "packets.sqlite   : 227 frames indexed",
+        "",
+        "# --- Sample packets.sqlite (first 5 frames) ---",
+        "frame=1 ts=2009-11-19T02:14:17.710021Z 192.168.1.105:49583 -> 208.111.129.62:80 (tcp)",
+        "frame=2 ts=2009-11-19T02:14:17.710022Z 192.168.1.105:49583 -> 208.111.129.62:80 (tcp)",
+        "frame=3 ts=2009-11-19T02:14:17.806253Z 208.111.129.62:80 -> 192.168.1.105:49583 (tcp)",
+        "frame=4 ts=2009-11-19T02:14:17.806254Z 208.111.129.62:80 -> 192.168.1.105:49583 (tcp)",
+        "frame=5 ts=2009-11-19T02:14:17.806472Z 192.168.1.105:49583 -> 208.111.129.62:80 (tcp)"
+      ]
+    },
+    "detect": {
+      "title": "4. Detect (Rule Deterministik & JA4 Watchlist)",
+      "shell_label": "wb-arya@rg-nfp-app | rules",
+      "azure_cmd": "wb rules list && wb status",
+      "local_cmd": "python -m nfp detect --case cases/bench-m57-patents",
+      "output_lines": [
+        "total_alerts : 0",
+        "0 alert terdeteksi pada ambang aturan saat ini."
+      ]
+    },
+    "agent": {
+      "title": "5b. Forensic Triage Agent & Citation Verifier",
+      "shell_label": "nfp-agent@local | ollama",
+      "azure_cmd": "python -m nfp triage --case cases/bench-m57-patents --ai-mode local",
+      "local_cmd": "python -m nfp ask --case cases/bench-m57-patents --query \"Ringkas kill-chain host terdampak\" --ai-mode local",
+      "output_lines": [
+        "mode             : off (requested=off)",
+        "handoff_verified : True",
+        "verified_claims  : 0",
+        "rejected_claims  : 0",
+        "tool_calls       : 1",
+        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T14:41:38.086598Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 0}",
+        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T14:41:38.086598Z\", \"mode\": \"off\", \"status\": \"Tidak ada alert.\", \"verified\": 0, \"rejected\": 0}"
+      ]
+    },
+    "quarantine": {
+      "title": "Audit 5b (Karantina Klaim Ditolak Verifier)",
+      "shell_label": "nfp-verifier@local | quarantine",
+      "azure_cmd": "python -m nfp verify --case cases/bench-m57-patents",
+      "local_cmd": "python -m nfp triage --case cases/bench-m57-patents --ai-mode off --out cases/bench-m57-patents-audit",
+      "output_lines": [
+        "quarantined_claims : 0",
+        "Tidak ada klaim dikarantina pada kasus ini."
+      ]
+    },
+    "report": {
+      "title": "5. Report (Corporate DFIR PDF & Timeline HTML)",
+      "shell_label": "nfp-report@local | pdf+html",
+      "azure_cmd": "wb cases bench-m57-patents",
+      "local_cmd": "python -m nfp report --case cases/bench-m57-patents",
+      "output_lines": [
+        "timeline.html : TERSEDIA",
+        "report.pdf    : TERSEDIA",
+        "integrity     : LULUS",
+        "alerts        : 0",
+        "verified_5b   : 0"
+      ]
+    },
+    "azure": {
+      "title": "Cloud Vault (Azure Blob WORM, job-nfp & wb-arya)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "az containerapp job execution list -n job-nfp -g rg-nfp-app -o table && wb cases bench-m57-patents",
+      "local_cmd": "python -m nfp azure status && python -m nfp azure list",
+      "output_lines": [
+        "storage_account : rg-nfp-evidence / stnfpkel3ev1212",
+        "status          : Kasus lokal (belum diimpor dari container cases Azure)",
+        "petunjuk        : wb submit m57-patents-http.pcap --case bench-m57-patents"
+      ]
+    }
+  }
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Linimasa bench-unit42-quiz</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #595959;
+  --grid: #e7e7e7; --axis: #c2c2c2; --accent: #1b64be;
+  --critical: #dc3c3d; --high: #f18a59; --medium: #fbb315; --low: #8a8a8a;
+  --good-text: #006c10; --bad-text: #b3261e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1400px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0; overflow-wrap: anywhere; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+section { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 20px; margin-top: 16px; }
+.sub { color: var(--ink-2); font-size: 14px; }
+code { font: 14px/1.5 Consolas, "Cascadia Mono", Menlo, monospace; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+
+.status strong { font-size: 20px; color: var(--good-text); }
+.status.gagal { border: 2px solid var(--bad-text); }
+.status.gagal strong { color: var(--bad-text); }
+.status ul { margin: 8px 0 0; padding-left: 20px; white-space: pre-line; overflow-wrap: anywhere; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; margin: 16px 0 0; }
+dt { color: var(--ink-2); }
+dd { margin: 0; min-width: 0; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 24px; }
+.filters label { display: grid; gap: 4px; font-size: 14px; color: var(--ink-2); }
+.filters .sub { padding-bottom: 8px; }
+select, button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 6px 12px; min-height: 38px; }
+select { max-width: 320px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--ink-2); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 12px; font-size: 14px; color: var(--ink-2); }
+.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.critical { background: var(--critical); } .high { background: var(--high); }
+.medium { background: var(--medium); } .low { background: var(--low); }
+.chart { display: grid; grid-template-columns: minmax(90px, 200px) 1fr; }
+.lane-label { padding: 8px 12px 8px 0; font-size: 15px; border-top: 1px solid var(--grid); overflow-wrap: anywhere; }
+.lane { position: relative; border-top: 1px solid var(--grid); min-height: 40px; }
+.gridline { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grid); }
+.mark { position: absolute; height: 24px; min-width: 24px; margin-left: -6px; padding: 5px 6px; }
+.mark i { display: block; height: 14px; border-radius: 4px; box-shadow: 0 0 0 2px var(--surface); }
+.mark:hover i, .mark:focus i { outline: 2px solid var(--ink); }
+.axis { position: relative; height: 28px; border-top: 1px solid var(--axis); }
+.axis span { position: absolute; top: 4px; transform: translateX(-50%); font-size: 14px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#tip { position: fixed; z-index: 2; max-width: 340px; background: var(--ink); color: #fff; border-radius: 6px; padding: 8px 12px; font-size: 14px; pointer-events: none; white-space: pre-line; overflow-wrap: anywhere; }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 14px; font-weight: 600; color: var(--ink-2); padding: 0 16px 8px 0; white-space: nowrap; }
+td { vertical-align: top; border-top: 1px solid var(--grid); padding: 12px 16px 12px 0; overflow-wrap: anywhere; min-width: 130px; }
+td ul { margin: 0; padding-left: 18px; }
+.time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr:target td { background: #e9f2fd; }
+.host { min-width: 200px; }
+.proof { min-width: 300px; }
+.proof code { display: block; max-height: 4.5em; overflow-y: auto; margin-bottom: 6px; }
+.badge { display: inline-block; font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--axis); color: var(--ink); background: var(--page); margin-right: 6px; }
+.badge.good { border-color: var(--good-text); color: var(--good-text); }
+.badge.bad { border-color: var(--bad-text); color: var(--bad-text); }
+.finding-card { border-top: 1px solid var(--grid); padding: 14px 0; }
+.finding-card:first-of-type { border-top: 0; padding-top: 6px; }
+.finding-card h3 { margin: 0 0 6px; font-size: 16px; }
+.finding-card p { margin: 0 0 8px; }
+.finding-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+@media (max-width: 700px) { .axis span:nth-child(even) { display: none; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Linimasa serangan: bench-unit42-quiz</h1>
+<div class="sub">Semua waktu dalam UTC. WIB (UTC+7) hanya keterangan tambahan. Dasbor dibuat 2026-12-17 14:41:37 UTC.</div>
+
+<section class="status lulus">
+  <strong>Integritas bukti: LULUS</strong>
+  <div class="sub">Diperiksa saat dasbor dibuat. Untuk memeriksa ulang: <code>python -m nfp verify</code></div>
+  <dl>
+    <dt>Bukti (pcap)</dt><dd>2023-07-Unit42-Wireshark-quiz.pcap<br><code>SHA-256 7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e</code></dd>
+    <dt>Format</dt><dd>pcap, 2497 paket (python-fallback)</dd>
+    <dt>Rentang rekaman</dt><dd>2023-07-10T22:39:22.849048Z sampai 2023-07-10T22:39:58.364177Z</dd>
+    <dt>TLS key log</dt><dd>tidak ada</dd>
+  </dl>
+</section>
+
+<div class="filters">
+  <label>Jenis alert
+    <select id="f-type"><option value="">Semua</option>
+<option value="http_c2">Komunikasi C2 / Staging HTTP</option>    </select></label>
+  <label>Host
+    <select id="f-host"><option value="">Semua</option>
+<option value="10.7.10.47">10.7.10.47</option><option value="195.161.114.3">195.161.114.3</option><option value="92.118.151.9">92.118.151.9</option>    </select></label>
+  <button type="button" id="f-reset">Hapus filter</button>
+  <span class="sub" id="f-count" aria-live="polite">2 dari 2 alert</span>
+</div>
+
+<section>
+  <h2>Linimasa alert (UTC)</h2>
+  <div class="legend">
+<span><i class="key critical"></i>critical</span><span><i class="key high"></i>high</span><span><i class="key medium"></i>medium</span><span><i class="key low"></i>low</span>  </div>
+  <div class="chart">
+    <div class="lane-label">Komunikasi C2 / Staging HTTP</div>
+    <div class="lane" style="height:40px">
+<div class="gridline" style="left:4.281%"></div><div class="gridline" style="left:37.701%"></div><div class="gridline" style="left:71.121%"></div>      <a class="mark" href="#a1" data-type="http_c2" data-hosts="[&#34;10.7.10.47&#34;, &#34;195.161.114.3&#34;]"
+         style="left:16.71%;width:calc(55.567% + 12px);top:8px"
+         aria-label="2023-07-10 22:39:47 sampai 2023-07-10 22:39:49 UTC. Komunikasi C2 / Staging HTTP, high. 10.7.10.47 ke 195.161.114.3:80"
+         data-tip="2023-07-10 22:39:47 UTC
+sampai 2023-07-10 22:39:49 UTC
+Komunikasi C2 / Staging HTTP (high)
+10.7.10.47 → 195.161.114.3:80"><i class="high"></i></a>
+      <a class="mark" href="#a2" data-type="http_c2" data-hosts="[&#34;10.7.10.47&#34;, &#34;92.118.151.9&#34;]"
+         style="left:77.6%;width:calc(5.69% + 12px);top:8px"
+         aria-label="2023-07-10 22:39:49 sampai 2023-07-10 22:39:49 UTC. Komunikasi C2 / Staging HTTP, high. 10.7.10.47 ke 92.118.151.9:80"
+         data-tip="2023-07-10 22:39:49 UTC
+sampai 2023-07-10 22:39:49 UTC
+Komunikasi C2 / Staging HTTP (high)
+10.7.10.47 → 92.118.151.9:80"><i class="high"></i></a>
+    </div>
+    <div></div>
+    <div class="axis"><span style="left:4.281%">22:39:47</span><span style="left:37.701%">22:39:48</span><span style="left:71.121%">22:39:49</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Temuan dan bukti</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Waktu</th><th>Temuan</th><th>Host</th><th>Alasan</th><th>Bukti paket</th></tr></thead>
+    <tbody>
+    <tr id="a1" data-type="http_c2" data-hosts="[&#34;10.7.10.47&#34;, &#34;195.161.114.3&#34;]">
+      <td class="time">2023-07-10 22:39:47 UTC
+<br>sampai 2023-07-10 22:39:49        <div class="sub">2023-07-11 05:39:47 WIB</div></td>
+      <td><b>Komunikasi C2 / Staging HTTP</b>
+        <div><i class="key high"></i>high, skor 85</div>
+        <div class="sub">A-0001 · T1071.001 · T1059.001</div></td>
+      <td class="host">10.7.10.47<br>→ 195.161.114.3:80</td>
+      <td><ul><li>User-Agent scripting/LOLBin (Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031) pada HTTP eksternal ke 623start.site/?status=start&amp;av=Windows%20Defender</li><li>parameter recon/staging AV terdeteksi pada URI HTTP eksternal (623start.site/?status=start&amp;av=Windows%20Defender)</li><li>User-Agent scripting/LOLBin (Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031) pada HTTP eksternal ke 623start.site/?status=install</li><li>parameter recon/staging AV terdeteksi pada URI HTTP eksternal (623start.site/?status=install)</li></ul></td>
+      <td class="proof">
+<code>frame.number in {1354..1363}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: C8wcFmYgkwta9B7P57</div></td>
+    </tr>
+    <tr id="a2" data-type="http_c2" data-hosts="[&#34;10.7.10.47&#34;, &#34;92.118.151.9&#34;]">
+      <td class="time">2023-07-10 22:39:49 UTC
+<br>sampai 2023-07-10 22:39:49        <div class="sub">2023-07-11 05:39:49 WIB</div></td>
+      <td><b>Komunikasi C2 / Staging HTTP</b>
+        <div><i class="key high"></i>high, skor 78</div>
+        <div class="sub">A-0002 · T1105 · T1036</div></td>
+      <td class="host">10.7.10.47<br>→ 92.118.151.9:80</td>
+      <td><ul><li>unduhan berkamuflase ekstensi media/dokumen ke guiatelefonos.com/data/czx.jpg (User-Agent kosong; MIME respons text/html)</li></ul></td>
+      <td class="proof">
+<code>frame.number in {1366..1371, 1373}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: CxeCMYh3TycUf27Em5</div></td>
+    </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Profil host</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>IP</th><th>Nama host</th><th>MAC</th><th>Peran</th><th>Alert</th><th>User-Agent</th></tr></thead>
+    <tbody>
+    <tr data-host="10.7.10.47">
+      <td>10.7.10.47<div class="sub">muncul di alert</div></td>
+      <td>DESKTOP-9PEA63H</td><td>80:86:5b:ab:1e:c4</td><td>local_host</td><td>2</td>
+      <td><div>Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031</div></td>
+    </tr>
+    <tr data-host="195.161.114.3">
+      <td>195.161.114.3</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>1</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="92.118.151.9">
+      <td>92.118.151.9</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>1</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="0.0.0.0">
+      <td>0.0.0.0</td>
+      <td>DESKTOP-9PEA63H</td><td>80:86:5b:ab:1e:c4</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="10.7.10.1">
+      <td>10.7.10.1</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>local_host</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="10.7.10.255">
+      <td>10.7.10.255</td>
+      <td>-</td><td>-</td><td>local_host</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="10.7.10.9">
+      <td>10.7.10.9</td>
+      <td>-</td><td>10:98:36:f4:95:c1</td><td>dns_server</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.18.254">
+      <td>13.107.18.254</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.21.200">
+      <td>13.107.21.200</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.246.57">
+      <td>13.107.246.57</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.42.254">
+      <td>13.107.42.254</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.5.88">
+      <td>13.107.5.88</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.107.6.163">
+      <td>13.107.6.163</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="13.66.14.83">
+      <td>13.66.14.83</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="152.199.24.163">
+      <td>152.199.24.163</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="194.26.135.119">
+      <td>194.26.135.119</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="20.42.65.88">
+      <td>20.42.65.88</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="20.7.1.246">
+      <td>20.7.1.246</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="204.79.197.200">
+      <td>204.79.197.200</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="204.79.197.203">
+      <td>204.79.197.203</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="204.79.197.222">
+      <td>204.79.197.222</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="224.0.0.22">
+      <td>224.0.0.22</td>
+      <td>-</td><td>-</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="224.0.0.251">
+      <td>224.0.0.251</td>
+      <td>-</td><td>-</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="23.11.231.136">
+      <td>23.11.231.136</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="23.218.232.189">
+      <td>23.218.232.189</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="255.255.255.255">
+      <td>255.255.255.255</td>
+      <td>-</td><td>-</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="52.108.8.254">
+      <td>52.108.8.254</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="52.248.96.54">
+      <td>52.248.96.54</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    <tr data-host="72.21.81.200">
+      <td>72.21.81.200</td>
+      <td>-</td><td>00:b0:64:98:ad:54</td><td>external</td><td>0</td>
+      <td>-</td>
+    </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="lapisan-5b">
+  <h2>Sintesis kill-chain terverifikasi (Lapisan 5b)</h2>
+  <div class="finding-meta">
+    <span class="badge">Triase berbasis aturan luring (mode=off)</span>
+  </div>
+  <p class="sub">Menampilkan 2 klaim terverifikasi dari 2 klaim.</p>
+  <article class="finding-card">
+    <h3>Command and Control <span class="badge">T1071.001</span> <span class="badge">T1059.001</span></h3>
+    <p>2023-07-10T22:39:47.371895Z | Indikasi komunikasi C2 / staging HTTP pada koneksi dari 10.7.10.47 ke 195.161.114.3. Domain pada UID ini: 623start.site. SHA-256 pada UID ini: abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612.</p>
+    <div class="sub">Sitasi: <code>A-0001, C8wcFmYgkwta9B7P57, frame 1354, 10.7.10.47, 195.161.114.3, 623start.site, abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612</code></div>
+    <div class="finding-meta"><code>frame.number in {1354}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+  <article class="finding-card">
+    <h3>Command and Control <span class="badge">T1105</span> <span class="badge">T1036</span></h3>
+    <p>2023-07-10T22:39:49.193840Z | Indikasi komunikasi C2 / staging HTTP pada koneksi dari 10.7.10.47 ke 92.118.151.9. Domain pada UID ini: guiatelefonos.com. SHA-256 pada UID ini: 5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523. Urutan waktu pada IP sumber yang sama dengan A-0001 (1.821945 detik sebelumnya).</p>
+    <div class="sub">Sitasi: <code>A-0002, CxeCMYh3TycUf27Em5, frame 1366, 10.7.10.47, 92.118.151.9, guiatelefonos.com, 5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523, A-0001, C8wcFmYgkwta9B7P57, frame 1354</code></div>
+    <div class="finding-meta"><code>frame.number in {1366}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+</section>
+</main>
+<div id="tip" hidden></div>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const all = sel => [...document.querySelectorAll(sel)];
+
+// Filter: grafik, tabel temuan, dan profil host selalu memakai pilihan yang sama.
+function applyFilter() {
+  const type = $("f-type").value, host = $("f-host").value;
+  for (const el of all("[data-type]"))
+    el.hidden = (type && el.dataset.type !== type) || (host && !JSON.parse(el.dataset.hosts).includes(host));
+  for (const el of all("[data-host]")) el.hidden = host && el.dataset.host !== host;
+  const rows = all("tr[data-type]");
+  $("f-count").textContent = `${rows.filter(r => !r.hidden).length} dari ${rows.length} alert`;
+}
+if ($("f-type")) {
+  $("f-type").onchange = $("f-host").onchange = applyFilter;
+  $("f-reset").onclick = () => { $("f-type").value = $("f-host").value = ""; applyFilter(); };
+  applyFilter();  // sebagian browser mengingat pilihan lama saat halaman dimuat ulang
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {
+    const t = document.createElement("textarea");  // cadangan bila izin clipboard ditolak
+    t.value = text; document.body.append(t); t.select();
+    const ok = document.execCommand("copy"); t.remove(); return ok;
+  }
+}
+for (const b of all(".copy")) b.onclick = async () => {
+  const ok = await copy(b.previousElementSibling.textContent);
+  b.textContent = ok ? "Tersalin" : "Gagal, salin manual";
+  setTimeout(() => { b.textContent = "Salin filter Wireshark"; }, 1500);
+};
+
+// Tooltip: textContent, bukan innerHTML, karena isinya berasal dari pcap.
+const tip = $("tip");
+for (const m of all(".mark")) {
+  const show = () => {
+    tip.textContent = m.dataset.tip; tip.hidden = false;
+    const r = m.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(r.left, innerWidth - w - 8)) + "px";
+    tip.style.top = (r.top > h + 12 ? r.top - h - 4 : r.bottom + 4) + "px";
+  };
+  m.onpointerenter = m.onfocus = show;
+  m.onpointerleave = m.onblur = () => { tip.hidden = true; };
+}
+</script>
+</body>
+</html>

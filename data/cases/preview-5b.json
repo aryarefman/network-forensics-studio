@@ -1,0 +1,878 @@
+{
+  "case_id": "preview-5b",
+  "path": "preview-5b",
+  "manifest": {
+    "file": "simulasi.pcap",
+    "size_bytes": 0,
+    "format": "pcap",
+    "packets": 9,
+    "first_utc": "2026-12-01T03:14:01Z",
+    "last_utc": "2026-12-01T03:14:09Z",
+    "clock_offset_sec": 0,
+    "has_keylog": false,
+    "keylog_source": "none",
+    "extractor_engine": "",
+    "evidence_sha256": "1cdd2f435e9272f0c210dfbec43a552cb98b9da0000ff8195268307306448ea4"
+  },
+  "integrity": {
+    "status": "LULUS",
+    "entries": 17,
+    "files_checked": 15,
+    "head": "72acd1c6de63562f802f521d9bd0b98c33e4a4478a226fb7d2069c1b26ecf075",
+    "problems": [],
+    "warnings": [],
+    "closed": true,
+    "has_custody": true
+  },
+  "custody": [
+    {
+      "action": "evidence_registered",
+      "detail": null,
+      "entry_hash": "cbce81b11fbd1d2785add73c21c9a233fdf1dcfc191a3323cb91208af25a543b",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\preview-5b\\sample_evidence.pcap",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "1cdd2f435e9272f0c210dfbec43a552cb98b9da0000ff8195268307306448ea4",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.830Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "f3b479169c15c981c89f24caee17de71b62312259e682e9f2cd432505b2c4e47",
+      "module": "fixture",
+      "path": "alerts.json",
+      "prev_hash": "a23fcc83d318fd47f20b179549ecafc12ad0e8dabb49694307b6263ded2e35d6",
+      "sha256": "b97546f1dc78b26f6bf066a68b2321f110844ba4f8c750a1e7191cd8b9e35f8f",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.832Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "e3e7f33b5f49fe72da7fc9d0de8f8280d9b11393d27da9480f92f8f0cf05f994",
+      "module": "fixture",
+      "path": "hosts.json",
+      "prev_hash": "50f3a84d933a7f676ea2ba0aea0294f97728cc54ec36bd893c9bbf10edff84ed",
+      "sha256": "73bfeb68b86e2dfa78dd7c56ac1523c86cb72e1b559a3909858625e2a71d89a5",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.834Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "d0c33c14cedf2563e3fa0685b644c5d85f3667f1ef9453226bc1fac13fa07992",
+      "module": "fixture",
+      "path": "http_objects/index.json",
+      "prev_hash": "839ece6d69e4ea785ae5bcefa4e6b0121c2ab1e49ede9f27965417cd29411297",
+      "sha256": "ed5b77428c4c7429590c4960f035a73fd3a58b80c6116eed01ff1abdace7fd75",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.836Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "9cc0ea09f8a8718ac5ba99e8439c8e277733b5c24f06b91ac7e36d1c29cc52fb",
+      "module": "fixture",
+      "path": "manifest.json",
+      "prev_hash": "ef14cb80418a4746f957e852f3354476d4dea0baf153ef1b11ed99214c72e9cd",
+      "sha256": "bd1b9a7cbba328a8dc5f65fd0cb76c3ac7a972c1614e55d4af209a5e1e91393c",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.837Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "3a76f91a2144041db0836497575a23cb292247cc6670083897dc8309810020a7",
+      "module": "fixture",
+      "path": "packets.sqlite",
+      "prev_hash": "d6d33386a9ee37aef1fee8318d8e1d06b23fcc953600d30986bcc815ba1820fd",
+      "sha256": "81661a8101a6514a0a28f6cbf79adfad0945510cf16f16442bea383dc36bff12",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.839Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "4e1241d70c05fd9b987e64aa24c95dbaff9af545b538f2412369d5cb5aae34c2",
+      "module": "fixture",
+      "path": "zeek/conn.log",
+      "prev_hash": "c033af3580c1032880c52907b4964f160648de55646eb23ad5d39f71c64a0957",
+      "sha256": "cb6919d5b0764f5d399b0a84b39d2f95c78ad346dafc4a5d8d1a2b263f89d3ce",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.840Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "f881210e9b44d3e40193f351d2014b062e7b1ebde1b7c26dd49203ad5182d4c4",
+      "module": "fixture",
+      "path": "zeek/dns.log",
+      "prev_hash": "14ed3eec3837452373a5da4121238ed942da8816125fbbbadecaa4739888a8fd",
+      "sha256": "fe639728d9676119d39b3d71e6b9ceb1b3c2afbc04008fba5965f6882356f92a",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.842Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "b80f6186be017ca31bc0bbf2c5e055e0657e9653ad466751a6f1e023c5498c5d",
+      "module": "fixture",
+      "path": "zeek/files.log",
+      "prev_hash": "415ec9d855f595129fd0c821cd681d5c11c16c384709daf363cf82ac898f5d78",
+      "sha256": "e95324e3398fa0b01afaa7ca85b76924c7aec4f38e657029589b4a7c4683abee",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.849Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "54cb5dba1a907f51a9fe6efd2f8b9201c888ee47b4aff5c8f4033c21a5faea4e",
+      "module": "fixture",
+      "path": "zeek/http.log",
+      "prev_hash": "333cb2446173fc2182d959468e004e2e52b0a650de2943eaa78c3cc91f3c5e14",
+      "sha256": "5cff780189e3f4e8caab91bb15a07c5f504a430cd800271477d8dc1cd53c73d2",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.851Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "581590869dd67cbe8afb33147fe72b36e946fce24f51063f2d59c04abe329688",
+      "module": "fixture",
+      "path": "zeek/ssl.log",
+      "prev_hash": "48b404faea8b1e2f901ad30a756da1420a17492c28602a8c1fcf094ae4d229d6",
+      "sha256": "f391a1a83fae676a7a0c2fdb73a41e1a3ad8f10fa42bf56abcdab7f7ada28e24",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:29.864Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "93c995e66a985a8709adecec177b38aa7cae1bf58b5c2e04397b64ef8dabce36",
+      "module": "agent",
+      "path": "agent_trace.jsonl",
+      "prev_hash": "8b267e184f07d2bb26f608aa3e4f6cdef52bd48eac5eba3df8f2b68b274fadbe",
+      "sha256": "cc1811b890ffb7f04fe30ff4c5f0b14a2b6f81c69ea10b86186cd1e4a0b63f54",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.003Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "25de1b933165b3760ef3057b8c70bd72a5fda87b7f20148e657eb444848e1f62",
+      "module": "agent",
+      "path": "agent_findings.json",
+      "prev_hash": "a4fbd80600d42b72575df6ae6ff67bc09a67c9b537b4ce14a173445a694ca8cc",
+      "sha256": "362ea8d1ef7b17d0dc623329b0b9fe54354868e2ae2a8732ac229974f4fc1b8c",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.024Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "6917b5d4a076cfa176df6a8f49adcb2ca8b0c4a0a8cf8aee486447862dc5d8f8",
+      "module": "report",
+      "path": "timeline.html",
+      "prev_hash": "560d002d3fb0f748ab5be67df5d0974791c890da9f039eff5288812091d97819",
+      "sha256": "296cebfeca4bf8a5f501dbb0d70374f8a34bad8c5101ad3296e31d2b81855276",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.298Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "5bd178acbf384c7fe5408e6130dacfebc55f961951b78eabfb2518f6289bee57",
+      "module": "report",
+      "path": "report.pdf",
+      "prev_hash": "82ea4c66519dba021910d8625446f88f35ee2a7f00f08b36d97922e411a926e7",
+      "sha256": "20e5c8c29e9f429003bf88f15efecc7703347d300ccf21a338d2377e037b9e8b",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.323Z"
+    },
+    {
+      "action": "evidence_rechecked",
+      "detail": null,
+      "entry_hash": "1870b77c9befa86ea9878e803f36598d2a8969aaff3a63c14d0c8c4e51c02cc8",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\preview-5b\\sample_evidence.pcap",
+      "prev_hash": "6d07327c94ba73b5c46455f276e35a54032a3d2f1912dc396715787b8c7658d7",
+      "sha256": "1cdd2f435e9272f0c210dfbec43a552cb98b9da0000ff8195268307306448ea4",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.324Z"
+    },
+    {
+      "action": "case_closed",
+      "detail": null,
+      "entry_hash": "f4ce66d170a493cd4501e591dc1e266ee52a1e8435ecea07a60423788c1ec71d",
+      "module": "protect",
+      "path": null,
+      "prev_hash": "d63feed0afb9a6b9c2a10015d44aed3a335b31b1415bf18995376739e618e2a7",
+      "sha256": null,
+      "tool": null,
+      "ts_utc": "2026-12-17T14:58:30.325Z"
+    }
+  ],
+  "extract": {
+    "engine": "zeek+sqlite",
+    "zeek_counts": {
+      "conn": 3,
+      "dns": 1,
+      "files": 1,
+      "http": 1,
+      "ssl": 1
+    },
+    "zeek_samples": {
+      "conn": [
+        {
+          "ts": 1796094841.0,
+          "duration": 5,
+          "uid": "CdemoHttp",
+          "id.orig_h": "10.0.0.7",
+          "id.resp_h": "192.0.2.80",
+          "id.orig_p": 51000,
+          "id.resp_p": 80,
+          "proto": "tcp"
+        },
+        {
+          "ts": 1796094847.0,
+          "duration": 0,
+          "uid": "CdemoDns",
+          "id.orig_h": "10.0.0.9",
+          "id.resp_h": "192.0.2.53",
+          "id.orig_p": 52000,
+          "id.resp_p": 53,
+          "proto": "udp"
+        },
+        {
+          "ts": 1796094848.0,
+          "duration": 1,
+          "uid": "CdemoTls",
+          "id.orig_h": "10.0.0.7",
+          "id.resp_h": "198.51.100.20",
+          "id.orig_p": 53000,
+          "id.resp_p": 443,
+          "proto": "tcp"
+        }
+      ],
+      "dns": [
+        {
+          "ts": 1796094847.0,
+          "duration": 0,
+          "uid": "CdemoDns",
+          "id.orig_h": "10.0.0.9",
+          "id.resp_h": "192.0.2.53",
+          "id.orig_p": 52000,
+          "id.resp_p": 53,
+          "proto": "udp",
+          "query": "uji.example"
+        }
+      ],
+      "files": [
+        {
+          "ts": 1796094845.0,
+          "conn_uids": [
+            "CdemoHttp"
+          ],
+          "sha256": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea"
+        }
+      ],
+      "http": [
+        {
+          "ts": 1796094844.0,
+          "duration": 5,
+          "uid": "CdemoHttp",
+          "id.orig_h": "10.0.0.7",
+          "id.resp_h": "192.0.2.80",
+          "id.orig_p": 51000,
+          "id.resp_p": 80,
+          "proto": "tcp",
+          "host": "unduh.example",
+          "method": "GET",
+          "uri": "/demo"
+        }
+      ],
+      "ssl": [
+        {
+          "ts": 1796094848.0,
+          "duration": 1,
+          "uid": "CdemoTls",
+          "id.orig_h": "10.0.0.7",
+          "id.resp_h": "198.51.100.20",
+          "id.orig_p": 53000,
+          "id.resp_p": 443,
+          "proto": "tcp",
+          "server_name": "sesi.example"
+        }
+      ]
+    },
+    "hosts": [
+      {
+        "ip": "10.0.0.7",
+        "hostname": "LAB-07",
+        "mac": "",
+        "role": "",
+        "user_agents": [
+          "demo/1"
+        ],
+        "alerts": 3
+      },
+      {
+        "ip": "10.0.0.9",
+        "hostname": "LAB-09",
+        "mac": "",
+        "role": "",
+        "user_agents": [],
+        "alerts": 1
+      }
+    ],
+    "http_objects": [
+      {
+        "filename": "demo.bin.quarantine",
+        "size_bytes": 4,
+        "mime_type": "application/octet-stream",
+        "uri": "/demo",
+        "sha256": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "zeek_uid": "CdemoHttp"
+      }
+    ],
+    "packet_count": 9,
+    "sample_packets": [
+      {
+        "frame_number": 1,
+        "ts_utc": "2026-12-01T03:14:01Z",
+        "src_ip": "10.0.0.7",
+        "dst_ip": "192.0.2.80",
+        "src_port": 51000,
+        "dst_port": 80,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 2,
+        "ts_utc": "2026-12-01T03:14:02Z",
+        "src_ip": "192.0.2.80",
+        "dst_ip": "10.0.0.7",
+        "src_port": 80,
+        "dst_port": 51000,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 3,
+        "ts_utc": "2026-12-01T03:14:03Z",
+        "src_ip": "10.0.0.7",
+        "dst_ip": "192.0.2.80",
+        "src_port": 51000,
+        "dst_port": 80,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 4,
+        "ts_utc": "2026-12-01T03:14:04Z",
+        "src_ip": "10.0.0.7",
+        "dst_ip": "192.0.2.80",
+        "src_port": 51000,
+        "dst_port": 80,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 5,
+        "ts_utc": "2026-12-01T03:14:05Z",
+        "src_ip": "192.0.2.80",
+        "dst_ip": "10.0.0.7",
+        "src_port": 80,
+        "dst_port": 51000,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 6,
+        "ts_utc": "2026-12-01T03:14:06Z",
+        "src_ip": "10.0.0.7",
+        "dst_ip": "192.0.2.80",
+        "src_port": 51000,
+        "dst_port": 80,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 7,
+        "ts_utc": "2026-12-01T03:14:07Z",
+        "src_ip": "10.0.0.9",
+        "dst_ip": "192.0.2.53",
+        "src_port": 52000,
+        "dst_port": 53,
+        "proto": "udp"
+      },
+      {
+        "frame_number": 8,
+        "ts_utc": "2026-12-01T03:14:08Z",
+        "src_ip": "10.0.0.7",
+        "dst_ip": "198.51.100.20",
+        "src_port": 53000,
+        "dst_port": 443,
+        "proto": "tcp"
+      },
+      {
+        "frame_number": 9,
+        "ts_utc": "2026-12-01T03:14:09Z",
+        "src_ip": "198.51.100.20",
+        "dst_ip": "10.0.0.7",
+        "src_port": 443,
+        "dst_port": 53000,
+        "proto": "tcp"
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "alert_id": "A-01",
+      "type": "executable_download",
+      "label": "Unduhan berkas eksekusi",
+      "severity": "high",
+      "score": 85,
+      "src": "10.0.0.7",
+      "dst": "192.0.2.80:80",
+      "start_utc": "2026-12-01T03:14:05Z",
+      "end_utc": "2026-12-01T03:14:05Z",
+      "attack": [
+        "T1105"
+      ],
+      "reasons": [
+        "Simulasi keluaran detektor untuk uji sitasi."
+      ],
+      "zeek_uid": [
+        "CdemoHttp"
+      ],
+      "frame_number": [
+        5
+      ],
+      "wireshark_filter": "frame.number in {5}"
+    },
+    {
+      "alert_id": "A-02",
+      "type": "dns_tunneling",
+      "label": "DNS tunneling",
+      "severity": "high",
+      "score": 85,
+      "src": "10.0.0.9",
+      "dst": "192.0.2.53:53",
+      "start_utc": "2026-12-01T03:14:07Z",
+      "end_utc": "2026-12-01T03:14:07Z",
+      "attack": [
+        "T1071.004"
+      ],
+      "reasons": [
+        "Simulasi keluaran detektor untuk uji sitasi."
+      ],
+      "zeek_uid": [
+        "CdemoDns"
+      ],
+      "frame_number": [
+        7
+      ],
+      "wireshark_filter": "frame.number in {7}"
+    },
+    {
+      "alert_id": "A-04",
+      "type": "data_exfiltration",
+      "label": "Eksfiltrasi data",
+      "severity": "high",
+      "score": 85,
+      "src": "10.0.0.7",
+      "dst": "192.0.2.80:80",
+      "start_utc": "2026-12-01T03:14:07Z",
+      "end_utc": "2026-12-01T03:14:07Z",
+      "attack": [
+        "T1041"
+      ],
+      "reasons": [
+        "Simulasi keluaran detektor untuk uji sitasi."
+      ],
+      "zeek_uid": [
+        "CdemoHttp"
+      ],
+      "frame_number": [
+        7
+      ],
+      "wireshark_filter": "frame.number in {7}"
+    },
+    {
+      "alert_id": "A-03",
+      "type": "c2_beacon",
+      "label": "Beacon C2",
+      "severity": "high",
+      "score": 85,
+      "src": "10.0.0.7",
+      "dst": "198.51.100.20:443",
+      "start_utc": "2026-12-01T03:14:08Z",
+      "end_utc": "2026-12-01T03:14:08Z",
+      "attack": [
+        "T1071.001"
+      ],
+      "reasons": [
+        "Simulasi keluaran detektor untuk uji sitasi."
+      ],
+      "zeek_uid": [
+        "CdemoTls"
+      ],
+      "frame_number": [
+        8
+      ],
+      "wireshark_filter": "frame.number in {8}"
+    }
+  ],
+  "agent": {
+    "available": true,
+    "mode": "off",
+    "requested_mode": "off",
+    "status": "ok",
+    "truncated": false,
+    "tool_calls": 1,
+    "handoff_verified": true,
+    "handoff_error": null,
+    "verified_count": 3,
+    "rejected_count": 1,
+    "findings": [
+      {
+        "verified": true,
+        "claim": "2026-12-01T03:14:05Z | Indikasi unduhan berkas eksekusi pada koneksi dari 10.0.0.7 (LAB-07) ke 192.0.2.80. Domain pada UID ini: unduh.example. SHA-256 pada UID ini: 2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea.",
+        "citations": [
+          "A-01",
+          "CdemoHttp",
+          "frame 5",
+          "10.0.0.7",
+          "192.0.2.80",
+          "unduh.example",
+          "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea"
+        ],
+        "attack": [
+          "T1105"
+        ],
+        "tactic": "Command and Control",
+        "alert_id": "A-01",
+        "start_utc": "2026-12-01T03:14:05Z",
+        "src": "10.0.0.7",
+        "dst": "192.0.2.80",
+        "zeek_uid": "CdemoHttp",
+        "frame_number": 5,
+        "filter": "frame.number in {5}",
+        "domain": "unduh.example",
+        "sha256": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea"
+      },
+      {
+        "verified": true,
+        "claim": "2026-12-01T03:14:07Z | Indikasi DNS tunneling pada koneksi dari 10.0.0.9 (LAB-09) ke 192.0.2.53. Domain pada UID ini: uji.example.",
+        "citations": [
+          "A-02",
+          "CdemoDns",
+          "frame 7",
+          "10.0.0.9",
+          "192.0.2.53",
+          "uji.example"
+        ],
+        "attack": [
+          "T1071.004"
+        ],
+        "tactic": "Command and Control",
+        "alert_id": "A-02",
+        "start_utc": "2026-12-01T03:14:07Z",
+        "src": "10.0.0.9",
+        "dst": "192.0.2.53",
+        "zeek_uid": "CdemoDns",
+        "frame_number": 7,
+        "filter": "frame.number in {7}",
+        "domain": "uji.example"
+      },
+      {
+        "verified": true,
+        "claim": "2026-12-01T03:14:08Z | Indikasi beacon C2 pada koneksi dari 10.0.0.7 (LAB-07) ke 198.51.100.20. Domain pada UID ini: sesi.example. Urutan waktu pada IP sumber yang sama dengan A-01 (3 detik sebelumnya).",
+        "citations": [
+          "A-03",
+          "CdemoTls",
+          "frame 8",
+          "10.0.0.7",
+          "198.51.100.20",
+          "sesi.example",
+          "A-01",
+          "CdemoHttp",
+          "frame 5"
+        ],
+        "attack": [
+          "T1071.001"
+        ],
+        "tactic": "Command and Control",
+        "alert_id": "A-03",
+        "start_utc": "2026-12-01T03:14:08Z",
+        "src": "10.0.0.7",
+        "dst": "198.51.100.20",
+        "zeek_uid": "CdemoTls",
+        "frame_number": 8,
+        "filter": "frame.number in {8}",
+        "domain": "sesi.example",
+        "previous_alert_id": "A-01",
+        "relation": {
+          "basis": "sequence",
+          "elapsed_seconds": 3.0
+        }
+      },
+      {
+        "verified": false,
+        "claim": "TIDAK TERVERIFIKASI",
+        "reason": "Klaim pada A-04 (UID CdemoHttp, frame 7) ditolak: frame 7 di packets.sqlite adalah aliran UDP 10.0.0.9:52000 -> 192.0.2.53:53 (2026-12-01T03:14:07Z), bukan koneksi Zeek CdemoHttp (TCP 10.0.0.7:51000 -> 192.0.2.80:80, 2026-12-01T03:14:01Z..2026-12-01T03:14:06Z).",
+        "tactic": "",
+        "attack": [],
+        "citations": [],
+        "alert_id": "A-04",
+        "zeek_uid": "CdemoHttp",
+        "frame_number": 7,
+        "mismatch": {
+          "checks_failed": [
+            "packet_not_in_conn"
+          ],
+          "candidate": {
+            "alert_id": "A-04",
+            "zeek_uid": "CdemoHttp",
+            "frame_number": 7
+          },
+          "expected": {
+            "alert_endpoints": "10.0.0.7 -> 192.0.2.80:80",
+            "alert_window": "2026-12-01T03:14:07Z",
+            "zeek_conn": "TCP 10.0.0.7:51000 -> 192.0.2.80:80, 2026-12-01T03:14:01Z..2026-12-01T03:14:06Z"
+          },
+          "observed": {
+            "packet_flow": "UDP 10.0.0.9:52000 -> 192.0.2.53:53",
+            "packet_ts": "2026-12-01T03:14:07Z",
+            "packet_proto": "udp"
+          }
+        }
+      }
+    ],
+    "trace": [
+      {
+        "event": "tool",
+        "step": 1,
+        "ts_utc": "2026-12-17T14:58:29.980613Z",
+        "tool": "query_alerts",
+        "args": {
+          "limit": 100
+        },
+        "status": "ok",
+        "count": 4
+      },
+      {
+        "event": "finish",
+        "ts_utc": "2026-12-17T14:58:29.989794Z",
+        "mode": "off",
+        "status": "ok",
+        "verified": 3,
+        "rejected": 1
+      }
+    ],
+    "trace_count": 2,
+    "trace_sha256": "cc1811b890ffb7f04fe30ff4c5f0b14a2b6f81c69ea10b86186cd1e4a0b63f54",
+    "inference": []
+  },
+  "report": {
+    "has_html": true,
+    "has_pdf": true,
+    "html_url": "./artifacts/preview-5b/timeline.html",
+    "pdf_url": "./artifacts/preview-5b/report.pdf"
+  },
+  "azure_meta": null,
+  "nodes": [
+    {
+      "id": "collect",
+      "step": "1",
+      "title": "Collect",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "9 paket",
+      "subtitle": "simulasi.pcap"
+    },
+    {
+      "id": "protect",
+      "step": "2",
+      "title": "Protect",
+      "owner": "Nisrina",
+      "status": "pass",
+      "badge": "LULUS",
+      "metric": "17 entri",
+      "subtitle": "15 berkas dicek"
+    },
+    {
+      "id": "extract",
+      "step": "3",
+      "title": "Extract",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "7 log Zeek",
+      "subtitle": "2 host, 1 objek HTTP"
+    },
+    {
+      "id": "detect",
+      "step": "4",
+      "title": "Detect",
+      "owner": "Oscar",
+      "status": "alert",
+      "badge": "4 ALERT",
+      "metric": "4 teknik ATT&CK",
+      "subtitle": "Tertinggi: HIGH"
+    },
+    {
+      "id": "agent",
+      "step": "5b",
+      "title": "Triage & Verifier",
+      "owner": "Arya",
+      "status": "pass",
+      "badge": "TERVERIFIKASI",
+      "metric": "3 lulus / 1 ditolak",
+      "subtitle": "Mode: off"
+    },
+    {
+      "id": "report",
+      "step": "5",
+      "title": "Report",
+      "owner": "Nisrina",
+      "status": "done",
+      "badge": "PDF & HTML",
+      "metric": "timeline.html + report.pdf",
+      "subtitle": "Siap dibuka luring"
+    },
+    {
+      "id": "azure",
+      "step": "Cloud",
+      "title": "Azure Vault",
+      "owner": "Atha / Tim",
+      "status": "idle",
+      "badge": "LOKAL SAJA",
+      "metric": "stnfpkel3ev1212",
+      "subtitle": "Kasus lokal"
+    }
+  ],
+  "terminal_views": {
+    "collect": {
+      "title": "1. Collect (Akuisisi PCAP & Manifest)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb submit simulasi.pcap --case preview-5b",
+      "local_cmd": "python -m nfp run --pcap simulasi.pcap --out cases/preview-5b",
+      "output_lines": [
+        "file             : simulasi.pcap",
+        "format           : pcap (0 bytes)",
+        "packets          : 9",
+        "window_utc       : 2026-12-01T03:14:01Z .. 2026-12-01T03:14:09Z",
+        "keylog_source    : none",
+        "extractor_engine : zeek+sqlite",
+        "evidence_sha256  : 1cdd2f435e9272f0c210dfbec43a552cb98b9da0000ff8195268307306448ea4"
+      ]
+    },
+    "protect": {
+      "title": "2. Protect (Verifikasi Rantai SHA-256 RFC 3227)",
+      "shell_label": "wb-arya@rg-nfp-app | custody",
+      "azure_cmd": "wb verify preview-5b",
+      "local_cmd": "python -m nfp verify --case cases/preview-5b --head 72acd1c6de63562f802f521d9bd0b98c33e4a4478a226fb7d2069c1b26ecf075",
+      "output_lines": [
+        "Kasus        : cases/preview-5b",
+        "Entri log    : 17",
+        "Berkas dicek : 15",
+        "Hash akhir   : 72acd1c6de63562f802f521d9bd0b98c33e4a4478a226fb7d2069c1b26ecf075",
+        "STATUS       : LULUS (case_closed)",
+        "",
+        "# --- Tail custody.jsonl ---",
+        "2026-12-17T14:58:30.003Z | artifact_registered  | agent    | agent_trace.jsonl",
+        "2026-12-17T14:58:30.024Z | artifact_registered  | agent    | agent_findings.json",
+        "2026-12-17T14:58:30.298Z | artifact_registered  | report   | timeline.html",
+        "2026-12-17T14:58:30.323Z | artifact_registered  | report   | report.pdf",
+        "2026-12-17T14:58:30.324Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\preview-5b\\sample_evidence.pcap",
+        "2026-12-17T14:58:30.325Z | case_closed          | protect  | -"
+      ]
+    },
+    "extract": {
+      "title": "3. Extract (Zeek + tshark + SQLite)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb replay preview-5b",
+      "local_cmd": "python -m nfp run --pcap simulasi.pcap --out cases/preview-5b --engine auto",
+      "output_lines": [
+        "engine           : zeek+sqlite",
+        "zeek/conn.log : 3 rows",
+        "zeek/dns.log : 1 rows",
+        "zeek/files.log : 1 rows",
+        "zeek/http.log : 1 rows",
+        "zeek/ssl.log : 1 rows",
+        "hosts.json       : 2 hosts",
+        "http_objects     : 1 quarantined files",
+        "packets.sqlite   : 9 frames indexed",
+        "",
+        "# --- Sample packets.sqlite (first 5 frames) ---",
+        "frame=1 ts=2026-12-01T03:14:01Z 10.0.0.7:51000 -> 192.0.2.80:80 (tcp)",
+        "frame=2 ts=2026-12-01T03:14:02Z 192.0.2.80:80 -> 10.0.0.7:51000 (tcp)",
+        "frame=3 ts=2026-12-01T03:14:03Z 10.0.0.7:51000 -> 192.0.2.80:80 (tcp)",
+        "frame=4 ts=2026-12-01T03:14:04Z 10.0.0.7:51000 -> 192.0.2.80:80 (tcp)",
+        "frame=5 ts=2026-12-01T03:14:05Z 192.0.2.80:80 -> 10.0.0.7:51000 (tcp)"
+      ]
+    },
+    "detect": {
+      "title": "4. Detect (Rule Deterministik & JA4 Watchlist)",
+      "shell_label": "wb-arya@rg-nfp-app | rules",
+      "azure_cmd": "wb rules list && wb status",
+      "local_cmd": "python -m nfp detect --case cases/preview-5b",
+      "output_lines": [
+        "total_alerts : 4",
+        "[HIGH    ] A-01 executable_download 10.0.0.7 -> 192.0.2.80:80 | ATT&CK=T1105 | frame.number in {5}",
+        "[HIGH    ] A-02 dns_tunneling 10.0.0.9 -> 192.0.2.53:53 | ATT&CK=T1071.004 | frame.number in {7}",
+        "[HIGH    ] A-04 data_exfiltration 10.0.0.7 -> 192.0.2.80:80 | ATT&CK=T1041 | frame.number in {7}",
+        "[HIGH    ] A-03 c2_beacon 10.0.0.7 -> 198.51.100.20:443 | ATT&CK=T1071.001 | frame.number in {8}"
+      ]
+    },
+    "agent": {
+      "title": "5b. Forensic Triage Agent & Citation Verifier",
+      "shell_label": "nfp-agent@local | ollama",
+      "azure_cmd": "python -m nfp triage --case cases/preview-5b --ai-mode local",
+      "local_cmd": "python -m nfp ask --case cases/preview-5b --query \"Ringkas kill-chain host terdampak\" --ai-mode local",
+      "output_lines": [
+        "mode             : off (requested=off)",
+        "handoff_verified : True",
+        "verified_claims  : 3",
+        "rejected_claims  : 1",
+        "tool_calls       : 1",
+        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T14:58:29.980613Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 4}",
+        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T14:58:29.989794Z\", \"mode\": \"off\", \"status\": \"ok\", \"verified\": 3, \"rejected\": 1}"
+      ]
+    },
+    "quarantine": {
+      "title": "Audit 5b (Karantina Klaim Ditolak Verifier)",
+      "shell_label": "nfp-verifier@local | quarantine",
+      "azure_cmd": "python -m nfp verify --case cases/preview-5b",
+      "local_cmd": "python -m nfp triage --case cases/preview-5b --ai-mode off --out cases/preview-5b-audit",
+      "output_lines": [
+        "quarantined_claims : 1",
+        "[DITOLAK] A-04 | uid=CdemoHttp | frame=7",
+        "  reason: Klaim pada A-04 (UID CdemoHttp, frame 7) ditolak: frame 7 di packets.sqlite adalah aliran UDP 10.0.0.9:52000 -> 192.0.2.53:53 (2026-12-01T03:14:07Z), bukan koneksi Zeek CdemoHttp (TCP 10.0.0.7:51000 -> 192.0.2.80:80, 2026-12-01T03:14:01Z..2026-12-01T03:14:06Z).",
+        "  checks_failed: packet_not_in_conn"
+      ]
+    },
+    "report": {
+      "title": "5. Report (Corporate DFIR PDF & Timeline HTML)",
+      "shell_label": "nfp-report@local | pdf+html",
+      "azure_cmd": "wb cases preview-5b",
+      "local_cmd": "python -m nfp report --case cases/preview-5b",
+      "output_lines": [
+        "timeline.html : TERSEDIA",
+        "report.pdf    : TERSEDIA",
+        "integrity     : LULUS",
+        "alerts        : 4",
+        "verified_5b   : 3"
+      ]
+    },
+    "azure": {
+      "title": "Cloud Vault (Azure Blob WORM, job-nfp & wb-arya)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "az containerapp job execution list -n job-nfp -g rg-nfp-app -o table && wb cases preview-5b",
+      "local_cmd": "python -m nfp azure status && python -m nfp azure list",
+      "output_lines": [
+        "storage_account : rg-nfp-evidence / stnfpkel3ev1212",
+        "status          : Kasus lokal (belum diimpor dari container cases Azure)",
+        "petunjuk        : wb submit simulasi.pcap --case preview-5b"
+      ]
+    }
+  }
+}

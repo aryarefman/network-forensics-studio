@@ -1,0 +1,262 @@
+{
+  "connected": true,
+  "storage_account": "stnfpkel3ev1212",
+  "subscription_id": "efcd4c84-c375-46a9-8f97-83aaa0376f84",
+  "resource_groups": {
+    "app": "rg-nfp-app",
+    "evidence": "rg-nfp-evidence"
+  },
+  "username": "Kelompok 3 ITS (@student.its.ac.id)",
+  "auth_source": "cached_browser",
+  "resources": [
+    {
+      "name": "job-nfp",
+      "type": "Microsoft.App/jobs",
+      "location": "eastasia"
+    },
+    {
+      "name": "cae-nfp-wp",
+      "type": "Microsoft.App/managedEnvironments",
+      "location": "eastasia"
+    },
+    {
+      "name": "wb-arya",
+      "type": "Microsoft.ContainerInstance/containerGroups",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "wb-atha",
+      "type": "Microsoft.ContainerInstance/containerGroups",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "wb-nisrina",
+      "type": "Microsoft.ContainerInstance/containerGroups",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "wb-oscar",
+      "type": "Microsoft.ContainerInstance/containerGroups",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "id-nfp-github",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "id-nfp-job",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "id-nfp-workbench",
+      "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+      "location": "indonesiacentral"
+    },
+    {
+      "name": "log-nfp",
+      "type": "Microsoft.OperationalInsights/workspaces",
+      "location": "indonesiacentral"
+    }
+  ],
+  "job_executions": [
+    {
+      "name": "job-nfp-dcq2v",
+      "status": "Succeeded",
+      "start_time": "2026-12-16T11:40:16+00:00",
+      "end_time": "2026-12-16T11:40:52+00:00",
+      "image": "ghcr.io/atoktajuddin/nfp:sha-4e646c9"
+    }
+  ],
+  "workbenches": [
+    {
+      "name": "wb-arya",
+      "member": "arya",
+      "location": "indonesiacentral",
+      "provisioning_state": "Succeeded",
+      "group_state": "Succeeded",
+      "container_name": "workbench",
+      "container_state": "Terminated",
+      "exit_code": 0,
+      "start_time": "2026-12-16T11:36:26.832Z",
+      "finish_time": "2026-12-16T11:45:30.101Z",
+      "restart_count": 0,
+      "image": "ghcr.io/atoktajuddin/nfp-workbench:main",
+      "cpu": 1.0,
+      "memory_gb": 4.0
+    },
+    {
+      "name": "wb-atha",
+      "member": "atha",
+      "location": "indonesiacentral",
+      "provisioning_state": "Succeeded",
+      "group_state": "Succeeded",
+      "container_name": "workbench",
+      "container_state": "Terminated",
+      "exit_code": 0,
+      "start_time": "2026-12-15T15:21:52.247Z",
+      "finish_time": "2026-12-15T15:43:21.251Z",
+      "restart_count": 0,
+      "image": "ghcr.io/atoktajuddin/nfp-workbench:main",
+      "cpu": 1.0,
+      "memory_gb": 4.0
+    },
+    {
+      "name": "wb-nisrina",
+      "member": "nisrina",
+      "location": "indonesiacentral",
+      "provisioning_state": "Succeeded",
+      "group_state": "Succeeded",
+      "container_name": "workbench",
+      "container_state": "Terminated",
+      "exit_code": 0,
+      "start_time": "2026-12-15T15:21:08.972Z",
+      "finish_time": "2026-12-15T15:42:41.181Z",
+      "restart_count": 0,
+      "image": "ghcr.io/atoktajuddin/nfp-workbench:main",
+      "cpu": 1.0,
+      "memory_gb": 4.0
+    },
+    {
+      "name": "wb-oscar",
+      "member": "oscar",
+      "location": "indonesiacentral",
+      "provisioning_state": "Succeeded",
+      "group_state": "Succeeded",
+      "container_name": "workbench",
+      "container_state": "Terminated",
+      "exit_code": 0,
+      "start_time": "2026-12-15T15:21:07.918Z",
+      "finish_time": "2026-12-15T15:42:36.603Z",
+      "restart_count": 0,
+      "image": "ghcr.io/atoktajuddin/nfp-workbench:main",
+      "cpu": 1.0,
+      "memory_gb": 4.0
+    }
+  ],
+  "workbench_logs": {
+    "container_group": "wb-arya",
+    "container": "workbench",
+    "lines": [
+      "\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.",
+      "\tAzureCliCredential: Azure CLI not found on path",
+      "\tAzurePowerShellCredential: PowerShell is not installed",
+      "\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.",
+      "\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.",
+      "To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "DefaultAzureCredential failed to retrieve a token from the included credentials.",
+      "Attempted credentials:",
+      "\tEnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.",
+      "Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.",
+      "\tWorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'tenant_id', 'token_file_path'.",
+      "\tManagedIdentityCredential: ManagedIdentityCredential authentication unavailable, no response from the IMDS endpoint.",
+      "\tSharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.",
+      "\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.",
+      "\tAzureCliCredential: Azure CLI not found on path",
+      "\tAzurePowerShellCredential: PowerShell is not installed",
+      "\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.",
+      "\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.",
+      "To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "DefaultAzureCredential failed to retrieve a token from the included credentials.",
+      "Attempted credentials:",
+      "\tEnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.",
+      "Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.",
+      "\tWorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'tenant_id', 'token_file_path'.",
+      "\tManagedIdentityCredential: ManagedIdentityCredential authentication unavailable, no response from the IMDS endpoint.",
+      "\tSharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.",
+      "\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.",
+      "\tAzureCliCredential: Azure CLI not found on path",
+      "\tAzurePowerShellCredential: PowerShell is not installed",
+      "\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.",
+      "\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.",
+      "To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "DefaultAzureCredential failed to retrieve a token from the included credentials.",
+      "Attempted credentials:",
+      "\tEnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.",
+      "Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.",
+      "\tWorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'tenant_id', 'token_file_path'.",
+      "\tManagedIdentityCredential: ManagedIdentityCredential authentication unavailable, no response from the IMDS endpoint.",
+      "\tSharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.",
+      "\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.",
+      "\tAzureCliCredential: Azure CLI not found on path",
+      "\tAzurePowerShellCredential: PowerShell is not installed",
+      "\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.",
+      "\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.",
+      "To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "[watchdog 2026-12-16T11:45:29Z] audit: GAGAL ClientAuthenticationError: DefaultAzureCredential failed to retrieve a token from the included credentials.",
+      "Attempted credentials:",
+      "\tEnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.",
+      "Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.",
+      "\tWorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'tenant_id', 'token_file_path'.",
+      "\tManagedIdentityCredential: ManagedIdentityCredential authentication unavailable, no response from the IMDS endpoint.",
+      "\tSharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.",
+      "\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.",
+      "\tAzureCliCredential: Azure CLI not found on path",
+      "\tAzurePowerShellCredential: PowerShell is not installed",
+      "\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.",
+      "\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.",
+      "To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "[watchdog 2026-12-16T11:45:29Z] state: /work kosong, snapshot dilewati"
+    ],
+    "line_count": 59,
+    "error": null
+  },
+  "active_rules": {
+    "detectors_loaded": true,
+    "detectors": {
+      "allowlist": {
+        "domains": [],
+        "ips": []
+      },
+      "c2_beacon": {
+        "min_connections": 8,
+        "max_cv": 0.2,
+        "max_payload_cv": 0.35
+      },
+      "dns_tunneling": {
+        "min_avg_query_len": 40,
+        "min_entropy": 3.5,
+        "min_unique_subdomains": 100,
+        "min_txt_null_ratio": 0.3
+      },
+      "data_exfiltration": {
+        "min_out_in_ratio": 10.0,
+        "min_out_bytes": 1048576,
+        "min_post_bytes": 524288
+      },
+      "executable_download": {
+        "suspicious_extensions": [
+          ".exe",
+          ".dll",
+          ".bat",
+          ".ps1",
+          ".vbs",
+          ".scr",
+          ".msi"
+        ],
+        "suspicious_mimes": [
+          "application/x-dosexec",
+          "application/x-msdownload",
+          "application/x-executable"
+        ]
+      },
+      "tls_anomaly": {
+        "flag_self_signed": true,
+        "flag_missing_sni": true,
+        "flag_sni_mismatch": true
+      }
+    },
+    "ja4_loaded": true,
+    "ja4_count": 1,
+    "ja4_entries": [
+      {
+        "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
+        "label": "contoh: Cobalt Strike C2 (sumber: threat intel)"
+      }
+    ],
+    "error": null
+  },
+  "checked_utc": "2026-12-17T15:07:00Z",
+  "error": null
+}

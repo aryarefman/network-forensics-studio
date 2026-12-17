@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Linimasa bench-wireshark-tls</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #595959;
+  --grid: #e7e7e7; --axis: #c2c2c2; --accent: #1b64be;
+  --critical: #dc3c3d; --high: #f18a59; --medium: #fbb315; --low: #8a8a8a;
+  --good-text: #006c10; --bad-text: #b3261e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1400px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0; overflow-wrap: anywhere; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+section { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 20px; margin-top: 16px; }
+.sub { color: var(--ink-2); font-size: 14px; }
+code { font: 14px/1.5 Consolas, "Cascadia Mono", Menlo, monospace; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+
+.status strong { font-size: 20px; color: var(--good-text); }
+.status.gagal { border: 2px solid var(--bad-text); }
+.status.gagal strong { color: var(--bad-text); }
+.status ul { margin: 8px 0 0; padding-left: 20px; white-space: pre-line; overflow-wrap: anywhere; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; margin: 16px 0 0; }
+dt { color: var(--ink-2); }
+dd { margin: 0; min-width: 0; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 24px; }
+.filters label { display: grid; gap: 4px; font-size: 14px; color: var(--ink-2); }
+.filters .sub { padding-bottom: 8px; }
+select, button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 6px 12px; min-height: 38px; }
+select { max-width: 320px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--ink-2); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 12px; font-size: 14px; color: var(--ink-2); }
+.key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.critical { background: var(--critical); } .high { background: var(--high); }
+.medium { background: var(--medium); } .low { background: var(--low); }
+.chart { display: grid; grid-template-columns: minmax(90px, 200px) 1fr; }
+.lane-label { padding: 8px 12px 8px 0; font-size: 15px; border-top: 1px solid var(--grid); overflow-wrap: anywhere; }
+.lane { position: relative; border-top: 1px solid var(--grid); min-height: 40px; }
+.gridline { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grid); }
+.mark { position: absolute; height: 24px; min-width: 24px; margin-left: -6px; padding: 5px 6px; }
+.mark i { display: block; height: 14px; border-radius: 4px; box-shadow: 0 0 0 2px var(--surface); }
+.mark:hover i, .mark:focus i { outline: 2px solid var(--ink); }
+.axis { position: relative; height: 28px; border-top: 1px solid var(--axis); }
+.axis span { position: absolute; top: 4px; transform: translateX(-50%); font-size: 14px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#tip { position: fixed; z-index: 2; max-width: 340px; background: var(--ink); color: #fff; border-radius: 6px; padding: 8px 12px; font-size: 14px; pointer-events: none; white-space: pre-line; overflow-wrap: anywhere; }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 14px; font-weight: 600; color: var(--ink-2); padding: 0 16px 8px 0; white-space: nowrap; }
+td { vertical-align: top; border-top: 1px solid var(--grid); padding: 12px 16px 12px 0; overflow-wrap: anywhere; min-width: 130px; }
+td ul { margin: 0; padding-left: 18px; }
+.time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr:target td { background: #e9f2fd; }
+.host { min-width: 200px; }
+.proof { min-width: 300px; }
+.proof code { display: block; max-height: 4.5em; overflow-y: auto; margin-bottom: 6px; }
+.badge { display: inline-block; font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--axis); color: var(--ink); background: var(--page); margin-right: 6px; }
+.badge.good { border-color: var(--good-text); color: var(--good-text); }
+.badge.bad { border-color: var(--bad-text); color: var(--bad-text); }
+.finding-card { border-top: 1px solid var(--grid); padding: 14px 0; }
+.finding-card:first-of-type { border-top: 0; padding-top: 6px; }
+.finding-card h3 { margin: 0 0 6px; font-size: 16px; }
+.finding-card p { margin: 0 0 8px; }
+.finding-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+@media (max-width: 700px) { .axis span:nth-child(even) { display: none; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Linimasa serangan: bench-wireshark-tls</h1>
+<div class="sub">Semua waktu dalam UTC. WIB (UTC+7) hanya keterangan tambahan. Dasbor dibuat 2026-12-17 14:41:38 UTC.</div>
+
+<section class="status lulus">
+  <strong>Integritas bukti: LULUS</strong>
+  <div class="sub">Diperiksa saat dasbor dibuat. Untuk memeriksa ulang: <code>python -m nfp verify</code></div>
+  <dl>
+    <dt>Bukti (pcapng)</dt><dd>wireshark.pcapng<br><code>SHA-256 cfda7dab293023a3136b2eb3fd8ef375c8e2e060c2eb55c6501e4607cceb494c</code></dd>
+    <dt>Format</dt><dd>pcapng, 1095 paket (python-fallback)</dd>
+    <dt>Rentang rekaman</dt><dd>2013-09-15T21:52:16.725950Z sampai 2013-09-15T21:52:17.696039Z</dd>
+    <dt>TLS key log</dt><dd>tidak ada</dd>
+  </dl>
+</section>
+
+<div class="filters">
+  <label>Jenis alert
+    <select id="f-type"><option value="">Semua</option>
+<option value="tls_anomaly">Anomali TLS</option>    </select></label>
+  <label>Host
+    <select id="f-host"><option value="">Semua</option>
+<option value="127.0.0.1">127.0.0.1</option>    </select></label>
+  <button type="button" id="f-reset">Hapus filter</button>
+  <span class="sub" id="f-count" aria-live="polite">4 dari 4 alert</span>
+</div>
+
+<section>
+  <h2>Linimasa alert (UTC)</h2>
+  <div class="legend">
+<span><i class="key critical"></i>critical</span><span><i class="key high"></i>high</span><span><i class="key medium"></i>medium</span><span><i class="key low"></i>low</span>  </div>
+  <div class="chart">
+    <div class="lane-label">Anomali TLS</div>
+    <div class="lane" style="height:112px">
+<div class="gridline" style="left:39.712%"></div><div class="gridline" style="left:91.016%"></div>      <a class="mark" href="#a1" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]"
+         style="left:25.652%;width:calc(48.696% + 12px);top:8px"
+         aria-label="2013-09-15 21:52:16 sampai 2013-09-15 21:52:17 UTC. Anomali TLS, medium. 127.0.0.1 ke 127.0.0.1:4430"
+         data-tip="2013-09-15 21:52:16 UTC
+sampai 2013-09-15 21:52:17 UTC
+Anomali TLS (medium)
+127.0.0.1 → 127.0.0.1:4430"><i class="medium"></i></a>
+      <a class="mark" href="#a2" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]"
+         style="left:26.299%;width:calc(42.757% + 12px);top:32px"
+         aria-label="2013-09-15 21:52:16 sampai 2013-09-15 21:52:17 UTC. Anomali TLS, medium. 127.0.0.1 ke 127.0.0.1:4431"
+         data-tip="2013-09-15 21:52:16 UTC
+sampai 2013-09-15 21:52:17 UTC
+Anomali TLS (medium)
+127.0.0.1 → 127.0.0.1:4431"><i class="medium"></i></a>
+      <a class="mark" href="#a3" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]"
+         style="left:30.118%;width:calc(43.183% + 12px);top:56px"
+         aria-label="2013-09-15 21:52:16 sampai 2013-09-15 21:52:17 UTC. Anomali TLS, medium. 127.0.0.1 ke 127.0.0.1:4433"
+         data-tip="2013-09-15 21:52:16 UTC
+sampai 2013-09-15 21:52:17 UTC
+Anomali TLS (medium)
+127.0.0.1 → 127.0.0.1:4433"><i class="medium"></i></a>
+      <a class="mark" href="#a4" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]"
+         style="left:35.127%;width:calc(33.094% + 12px);top:80px"
+         aria-label="2013-09-15 21:52:16 sampai 2013-09-15 21:52:17 UTC. Anomali TLS, medium. 127.0.0.1 ke 127.0.0.1:4432"
+         data-tip="2013-09-15 21:52:16 UTC
+sampai 2013-09-15 21:52:17 UTC
+Anomali TLS (medium)
+127.0.0.1 → 127.0.0.1:4432"><i class="medium"></i></a>
+    </div>
+    <div></div>
+    <div class="axis"><span style="left:39.712%">21:52:17</span><span style="left:91.016%">21:52:18</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Temuan dan bukti</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Waktu</th><th>Temuan</th><th>Host</th><th>Alasan</th><th>Bukti paket</th></tr></thead>
+    <tbody>
+    <tr id="a1" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]">
+      <td class="time">2013-09-15 21:52:16 UTC
+<br>sampai 2013-09-15 21:52:17        <div class="sub">2013-09-16 04:52:16 WIB</div></td>
+      <td><b>Anomali TLS</b>
+        <div><i class="key medium"></i>medium, skor 45</div>
+        <div class="sub">A-0001</div></td>
+      <td class="host">127.0.0.1<br>→ 127.0.0.1:4430</td>
+      <td><ul><li>SNI kosong</li></ul></td>
+      <td class="proof">
+<code>frame.number in {1..15, 31..45, 61..75, 106..135, 151..165, 181..195, 301..375, 391..405, 451..480, 496..510, 526..540, 571..600, 616..630, 646..660, 676..690, 796..900, 946..960, 976..990, 1006..1035, 1051..1065}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: C1jR6i7kLPvlbwofHN, C3dilWj4peTCx3xukC, C4PMHh90qJ9QY0s7bz, C7m9LRWYViEi9SR3Js, C9cFPM1xgXS7UzzMDd, CAXl2IsfpaVBKy5Zrr, CBUCU7kisOcxRnYKK0, CEmnKoKY5J2pDx4Qjl, CHChvI3CZehTURCOzU, CJNc4NzHrZ5jlGEdbp, CL6dXdOWlkRUqfjRmh, CP5rP3dK5WImb9Oat3, CQFAdxAlalcp0fhqSh, CSYCFLaLuNlorg2jvT, CSZAhAjaQdmJP6zfgv, CSjZTPzPsNYUDmBLQw, CTNGvjnonD3ILH48Au, CWbQzcHp6ItRba7E8W, CYBghEHRBxvskejRiZ, CaRmXOvLarW2l5uXlx, CbgrIA9c8a68GKzLx0, Cd1wQQzBCnC81yOoDd, CdIDsJ8GuORBHnd1cp, CgCHy2gxGpR6IL08IP, ChthDXup5fclKF7EF2, CoLsrqdCFtEHjB8MiH, CqjkPKOJ5QaaOr9WXE, Cth3DPC2LXkPDD9Mmh, CuR05d5D954EsF0H9y, CumRQ1oKzNkUi8KmM9, CvYOsaJaVhnkWO4VX0, CwtEtFX08uyaSB2qGG, CxjRnX5vMdecbt0ljT, CxxclMOlc0AWOOfZks</div></td>
+    </tr>
+    <tr id="a2" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]">
+      <td class="time">2013-09-15 21:52:16 UTC
+<br>sampai 2013-09-15 21:52:17        <div class="sub">2013-09-16 04:52:16 WIB</div></td>
+      <td><b>Anomali TLS</b>
+        <div><i class="key medium"></i>medium, skor 45</div>
+        <div class="sub">A-0002</div></td>
+      <td class="host">127.0.0.1<br>→ 127.0.0.1:4431</td>
+      <td><ul><li>SNI kosong</li></ul></td>
+      <td class="proof">
+<code>frame.number in {16..30, 46..60, 76..90, 226..240, 256..270, 286..300, 376..390, 436..450, 481..495, 511..525, 541..555, 721..735, 751..765, 781..795, 901..915, 931..945}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: C9TjpJLp1FRc6FX99D, CEmBeJXtO72QPEJUC0, CH9owFU5WOHUg6vuBb, CHO3xdWivOEStry0Qs, CNTJze71NQ6Iwc20Ax, CUyUCfZT4Gf3AfnoL7, CWBdJQfZzFdVJONABw, CWllRoxSep3qFA8tVG, CXktXSBLOFBrt2ot2S, ChvXQVuPgx1v1v5jAL, Cjorn8Sza1642CNFpy, CnfeMvKvJQVMoFNcjS, CntrOhX7Xlhdd4DnQW, CtnGoRQKqHZaRG2U8F, CuX08uWgkPXY1jhMkF, Cy7GCoLAr3PBVKuBED</div></td>
+    </tr>
+    <tr id="a3" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]">
+      <td class="time">2013-09-15 21:52:16 UTC
+<br>sampai 2013-09-15 21:52:17        <div class="sub">2013-09-16 04:52:16 WIB</div></td>
+      <td><b>Anomali TLS</b>
+        <div><i class="key medium"></i>medium, skor 45</div>
+        <div class="sub">A-0003</div></td>
+      <td class="host">127.0.0.1<br>→ 127.0.0.1:4433</td>
+      <td><ul><li>SNI kosong</li></ul></td>
+      <td class="proof">
+<code>frame.number in {91..105, 136..150, 166..180, 196..210, 406..420, 556..570, 601..615, 631..645, 661..675, 691..705, 991..1005, 1036..1050}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: C2TwaFo2fIT6RCBDLA, CAMI7WFM9IXYKPa8CU, CGkIVu54s60PhHv0hF, CNCI2YFsDWxuJXpD6D, CRVhNJX3HJHZnJtlgi, CRf0k0ePDUpydaNmuE, CYE1LjdCEB055sptg6, CfC2COpalNUR2NEQKL, CrlpECgpRwo5RIfh15, Crugc1zApYVD3Xy6HS, CtXvrKlaKxwwRaeAN6, CvA2lzmpBCC9s0C3FO</div></td>
+    </tr>
+    <tr id="a4" data-type="tls_anomaly" data-hosts="[&#34;127.0.0.1&#34;, &#34;127.0.0.1&#34;]">
+      <td class="time">2013-09-15 21:52:16 UTC
+<br>sampai 2013-09-15 21:52:17        <div class="sub">2013-09-16 04:52:16 WIB</div></td>
+      <td><b>Anomali TLS</b>
+        <div><i class="key medium"></i>medium, skor 45</div>
+        <div class="sub">A-0004</div></td>
+      <td class="host">127.0.0.1<br>→ 127.0.0.1:4432</td>
+      <td><ul><li>SNI kosong</li></ul></td>
+      <td class="proof">
+<code>frame.number in {211..225, 241..255, 271..285, 421..435, 706..720, 736..750, 766..780, 916..930}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: C3U6sr6WsUUn4jfPl1, CCjzKWC6Qs2PNg1Vfg, Cf1ioVGkY9AOB12Ehd, ChWVSldcA2nllYuFCG, ClGESP9xW4UQXYOiiS, CnNC67j2FtRCNdsjig, CrsQnjuGvdHuPSEmEz, CvLTAfVhrqKvlNJjaR</div></td>
+    </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Profil host</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>IP</th><th>Nama host</th><th>MAC</th><th>Peran</th><th>Alert</th><th>User-Agent</th></tr></thead>
+    <tbody>
+    <tr data-host="127.0.0.1">
+      <td>127.0.0.1</td>
+      <td>-</td><td>-</td><td>external</td><td>4</td>
+      <td>-</td>
+    </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="lapisan-5b">
+  <h2>Sintesis kill-chain terverifikasi (Lapisan 5b)</h2>
+  <div class="finding-meta">
+    <span class="badge">Triase berbasis aturan luring (mode=off)</span>
+  </div>
+  <p class="sub">Menampilkan 4 klaim terverifikasi dari 4 klaim.</p>
+  <article class="finding-card">
+    <h3>Observasi TLS</h3>
+    <p>2013-09-15T21:52:16.725950Z | Indikasi anomali TLS pada koneksi dari 127.0.0.1 ke 127.0.0.1.</p>
+    <div class="sub">Sitasi: <code>A-0001, CL6dXdOWlkRUqfjRmh, frame 1, 127.0.0.1, 127.0.0.1</code></div>
+    <div class="finding-meta"><code>frame.number in {1}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+  <article class="finding-card">
+    <h3>Observasi TLS</h3>
+    <p>2013-09-15T21:52:16.738566Z | Indikasi anomali TLS pada koneksi dari 127.0.0.1 ke 127.0.0.1. IP tujuan sama dengan A-0001 (0.012616 detik sebelumnya).</p>
+    <div class="sub">Sitasi: <code>A-0002, Cy7GCoLAr3PBVKuBED, frame 16, 127.0.0.1, 127.0.0.1, A-0001, CL6dXdOWlkRUqfjRmh, frame 1</code></div>
+    <div class="finding-meta"><code>frame.number in {16}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+  <article class="finding-card">
+    <h3>Observasi TLS</h3>
+    <p>2013-09-15T21:52:16.813004Z | Indikasi anomali TLS pada koneksi dari 127.0.0.1 ke 127.0.0.1. IP tujuan sama dengan A-0002 (0.074438 detik sebelumnya).</p>
+    <div class="sub">Sitasi: <code>A-0003, CAMI7WFM9IXYKPa8CU, frame 91, 127.0.0.1, 127.0.0.1, A-0002, Cy7GCoLAr3PBVKuBED, frame 16</code></div>
+    <div class="finding-meta"><code>frame.number in {91}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+  <article class="finding-card">
+    <h3>Observasi TLS</h3>
+    <p>2013-09-15T21:52:16.910639Z | Indikasi anomali TLS pada koneksi dari 127.0.0.1 ke 127.0.0.1. IP tujuan sama dengan A-0003 (0.097635 detik sebelumnya).</p>
+    <div class="sub">Sitasi: <code>A-0004, ChWVSldcA2nllYuFCG, frame 211, 127.0.0.1, 127.0.0.1, A-0003, CAMI7WFM9IXYKPa8CU, frame 91</code></div>
+    <div class="finding-meta"><code>frame.number in {211}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+</section>
+</main>
+<div id="tip" hidden></div>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const all = sel => [...document.querySelectorAll(sel)];
+
+// Filter: grafik, tabel temuan, dan profil host selalu memakai pilihan yang sama.
+function applyFilter() {
+  const type = $("f-type").value, host = $("f-host").value;
+  for (const el of all("[data-type]"))
+    el.hidden = (type && el.dataset.type !== type) || (host && !JSON.parse(el.dataset.hosts).includes(host));
+  for (const el of all("[data-host]")) el.hidden = host && el.dataset.host !== host;
+  const rows = all("tr[data-type]");
+  $("f-count").textContent = `${rows.filter(r => !r.hidden).length} dari ${rows.length} alert`;
+}
+if ($("f-type")) {
+  $("f-type").onchange = $("f-host").onchange = applyFilter;
+  $("f-reset").onclick = () => { $("f-type").value = $("f-host").value = ""; applyFilter(); };
+  applyFilter();  // sebagian browser mengingat pilihan lama saat halaman dimuat ulang
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {
+    const t = document.createElement("textarea");  // cadangan bila izin clipboard ditolak
+    t.value = text; document.body.append(t); t.select();
+    const ok = document.execCommand("copy"); t.remove(); return ok;
+  }
+}
+for (const b of all(".copy")) b.onclick = async () => {
+  const ok = await copy(b.previousElementSibling.textContent);
+  b.textContent = ok ? "Tersalin" : "Gagal, salin manual";
+  setTimeout(() => { b.textContent = "Salin filter Wireshark"; }, 1500);
+};
+
+// Tooltip: textContent, bukan innerHTML, karena isinya berasal dari pcap.
+const tip = $("tip");
+for (const m of all(".mark")) {
+  const show = () => {
+    tip.textContent = m.dataset.tip; tip.hidden = false;
+    const r = m.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(r.left, innerWidth - w - 8)) + "px";
+    tip.style.top = (r.top > h + 12 ? r.top - h - 4 : r.bottom + 4) + "px";
+  };
+  m.onpointerenter = m.onfocus = show;
+  m.onpointerleave = m.onblur = () => { tip.hidden = true; };
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "static_mode": true,
+  "ollama": {
+    "online": true,
+    "models": [
+      "qwen2.5:1.5b"
+    ],
+    "active_default": "qwen2.5:1.5b",
+    "error": null
+  },
+  "extractors": {
+    "native_zeek": false,
+    "native_tshark": false,
+    "docker": false,
+    "wsl": false,
+    "python_fallback": true
+  },
+  "azure": {
+    "sdk_installed": true,
+    "storage_account": "stnfpkel3ev1212",
+    "subscription_id": "efcd4c84-c375-46a9-8f97-83aaa0376f84",
+    "resource_groups": {
+      "app": "rg-nfp-app",
+      "evidence": "rg-nfp-evidence"
+    },
+    "connected": true,
+    "auth_source": "cached_browser",
+    "username": "Kelompok 3 ITS (@student.its.ac.id))",
+    "has_cached_login": true,
+    "error": null
+  },
+  "cases_dir": "cases (snapshot statis)",
+  "checked_utc": "2026-12-17T15:07:09Z"
+}

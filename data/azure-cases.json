@@ -1,0 +1,31 @@
+{
+  "connected": true,
+  "storage_account": "stnfpkel3ev1212",
+  "cases": [
+    {
+      "case_id": "arya-5b-quickstart",
+      "sha256": "090244c27e3c2ab6f4d9f63a11076ae9bd887ee67b28bfd9d1e62293065318a8",
+      "files": [
+        "case-arya-5b-quickstart.stix.json",
+        "case-arya-5b-quickstart.tsr",
+        "observations.json",
+        "retrohunt.json",
+        "run.json",
+        "run.log"
+      ],
+      "has_stix": true,
+      "has_tsr": true,
+      "has_run": true,
+      "has_retrohunt": true,
+      "last_modified": "2026-12-16T11:40:49+00:00"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "arya-5b-quickstart/quickstart.pcap",
+      "size_bytes": 2394,
+      "last_modified": "2026-12-16T11:39:45+00:00"
+    }
+  ],
+  "error": null
+}

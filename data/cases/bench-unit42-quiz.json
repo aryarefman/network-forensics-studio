@@ -1,0 +1,1594 @@
+{
+  "case_id": "bench-unit42-quiz",
+  "path": "bench-unit42-quiz",
+  "manifest": {
+    "file": "2023-07-Unit42-Wireshark-quiz.pcap",
+    "size_bytes": 1419604,
+    "format": "pcap",
+    "packets": 2497,
+    "first_utc": "2023-07-10T22:39:22.849048Z",
+    "last_utc": "2023-07-10T22:39:58.364177Z",
+    "clock_offset_sec": 25200,
+    "has_keylog": false,
+    "keylog_source": "none",
+    "extractor_engine": "python-fallback",
+    "evidence_sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e"
+  },
+  "integrity": {
+    "status": "LULUS",
+    "entries": 22,
+    "files_checked": 19,
+    "head": "8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+    "problems": [],
+    "warnings": [],
+    "closed": true,
+    "has_custody": true
+  },
+  "custody": [
+    {
+      "action": "evidence_registered",
+      "detail": "pcap",
+      "entry_hash": "cba9f6fc85777cd63643c7882366beadc3c8ce113674fcdf0c49adb56aebe091",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:36.999Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "94b7d08a3894776b51cdb7d32a54802218295f88eee40514ea99ad71afafc1a1",
+      "module": "collect",
+      "path": "working/evidence.pcap",
+      "prev_hash": "801fce2bc28546a16f6b488c47cc82be0913889ab7e47d6760e76d71db36d1ca",
+      "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.024Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "9dd3f94632e579b3f79da532d6a6eccbdebb2b7337eebaf5722940d5465c1b17",
+      "module": "collect",
+      "path": "manifest.json",
+      "prev_hash": "7e57bc2fadb719f31f7999dd1759d1424c2825f123f0f84c4a2fbd794c28cb3c",
+      "sha256": "5a9911f3bb12618d6e959bc29cd68c7d37d7c19f6e728c4636af3473b15e6596",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.028Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "5714722a9a2cb3f9ecb69b9518f2c583c59c1591e31edc439f41ad30dab2dd38",
+      "module": "extract",
+      "path": "zeek/conn.log",
+      "prev_hash": "24250032ad6b03623a9f52da74ca937ab03d6cf4322f5e1b20180b9082b9b304",
+      "sha256": "16804d959f71bd9cbc3ff55aba5a978a9931bf85d4225534ddb0f0659a279ac4",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.093Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "c6376f21ba4e392569df0bfd5466fb9135124eb942b7bce3bba0db4d9c8c7460",
+      "module": "extract",
+      "path": "zeek/dns.log",
+      "prev_hash": "34ca161c7002df5e955eb214acbbe5ae0633c4434ea92dddcdf77f7d4c1f3595",
+      "sha256": "adbc198585ab998e8ff88b5d1fd81592da53fdf1510c5c71a69cae0b6e390e32",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.100Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "a2881bbf8e0a1062ccd770d2b664169353848211762fee29c1858a84257bd890",
+      "module": "extract",
+      "path": "zeek/files.log",
+      "prev_hash": "13d7f79937bc137953d6ba3b3dc48d77641b5d8a5def13ea002e231a358f8975",
+      "sha256": "17fea554eb34c241af7fd14b304089d99e75df0d9dd9b83e650863221d4f5da1",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.103Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "67fb33a66aae71f703b381b5e24fba080832e2bf3985441479d25e271ac437f9",
+      "module": "extract",
+      "path": "zeek/http.log",
+      "prev_hash": "f35992fc4ee2f3050fc5460cfd288151ee1ee8031db9b9afda56d09f6a9d48fc",
+      "sha256": "0abfe2470e3dc3e5e669ec7270782dc971c2f01d18a8fbb3fa93caf92480c8da",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.105Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "7a7a6c4ad4abeaed1b224dd1ec20df93be15e3f237436bc5eab07b869d645bb4",
+      "module": "extract",
+      "path": "zeek/ssl.log",
+      "prev_hash": "254fb706041c137d1d1e3c33c30650d71c2c67062d896e2bc82e2dbf5384504b",
+      "sha256": "91fe49070fcac3cc46ca11cb146c22afe66e317b1456dd26526ec8a4c04cc505",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.109Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "02077bd9db0cd74399dcb1f86e2c50e32a2b5113b0214eb91a2e6dc03334a542",
+      "module": "extract",
+      "path": "hosts.json",
+      "prev_hash": "979ed90111fbc3f12a64db16636d264aa398d1561b341ca8f3c00f04d99c34e8",
+      "sha256": "f5d511ff2e02341828d1d0a35a02a53db62f8ce0bb6ab70f8a2d900c40077063",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.111Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "a90fe5f18a307c43ef8fba3997b517b45bba91b02ec511b3e1fe47a12d1573d0",
+      "module": "extract",
+      "path": "http_objects/F0jnkd6mv445AQuDVt.bin.quarantine",
+      "prev_hash": "36191419f8a52af2eb101ac3159f72846edf260c78536fa2c10a7f2ecc720895",
+      "sha256": "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.115Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "4a3886b6de779658c9bb34f8bb227eb1e57408e08547ffc22b658f4f6b556ca2",
+      "module": "extract",
+      "path": "http_objects/F29qFCNtHpw4eYQW52.bin.quarantine",
+      "prev_hash": "0a2d46309a0b896de6db1ed1442da6649b233798d12a700cb9df5114f50bf3e7",
+      "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.117Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "87ba3a94addbfb642c240874e448a4f35534c1c0e81308410fcede16dbb1e1f0",
+      "module": "extract",
+      "path": "http_objects/FsPKI29vp9kC1rPj4Q.bin.quarantine",
+      "prev_hash": "8d3fe677580818e3c550638c8c1d61c60fc4cb341da46c76a802502b044412ab",
+      "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.119Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "0f9135411758664b5a60f88114d909807ab3b4a426699dfb25445fd8485c622c",
+      "module": "extract",
+      "path": "http_objects/index.json",
+      "prev_hash": "35eb4733075d1e8b926f721a1a7f2bf02fc4765540b9145abcecc710ec979b3f",
+      "sha256": "ea36251310411cac67a5806e291164c8e08fdcc8fdbdb919e82d005d798889b1",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.122Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "36323e2fe65c6f84f1783f17dbc667b90cc3e1dc2b8b7d9edc90d5a9f413ef98",
+      "module": "extract",
+      "path": "packets.sqlite",
+      "prev_hash": "5780e746e581d0d3d26ed2d3d049620a6836607e615d1ca9061d9a349cea503e",
+      "sha256": "535226288f766993569c5d3439ec07a7e97a0fd07a2c02a93db1735aaacdca93",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.125Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "0cced1bfef3a40f8d1d6b6b745ed4ade5bd5939256ab5dee452047871b830b42",
+      "module": "extract",
+      "path": "manifest.json",
+      "prev_hash": "d6d53b685dd8ea8278ce82c09e7d1ea553ae0b1f36bbb7a36529f2e49c7b5d20",
+      "sha256": "ecbac62d00cfb9187cba3aed7cfcc286252bfc6e54b6d4853ffd21a9d39d4d6a",
+      "tool": "python-fallback",
+      "ts_utc": "2026-12-17T14:41:37.127Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "7a05a4f84fc45d9ca6711c001060e512e1db6643a5202e8c2a7ea49f981cac64",
+      "module": "detect",
+      "path": "alerts.json",
+      "prev_hash": "f1f6a26c87be6c5045a234630058052ae281622a87260da84fabe80b1a499270",
+      "sha256": "df4dbdafc8a3925b010e5232174e5fbef26107a5d3512e8e10050af4a6105980",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.139Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "3083e33e0d1b6ac45f3325e4051b56d27099f42a6c5808b7a496c72d5ad32964",
+      "module": "agent",
+      "path": "agent_trace.jsonl",
+      "prev_hash": "43d1335289b7cc20a7957e3543e600624b1f57d814d2440f75cd5d555bb73be0",
+      "sha256": "699df8abdc992b343fc9d873d913e0a61aa411d33068307910f55b92f3edff35",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.195Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "b36bd43870218f2bdeda17d0872775b7fd8727496c8a4e90e5eaef290d1d8a27",
+      "module": "agent",
+      "path": "agent_findings.json",
+      "prev_hash": "49d79c675f411290e5c7c5806c9e26791e9987d05ff92dd55882d34a5daa83c5",
+      "sha256": "f74c6fc7c3dcd414367d11f2da26ca83bc6fe1d5884eff51187b0c1e7681913d",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.212Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "9a451ecf42a4127ecf90be4ab019d04c5f6497b97d91f9194448ff5cbeaadc68",
+      "module": "report",
+      "path": "timeline.html",
+      "prev_hash": "4c41bef0cfc0a38df7618e2112ac75c58cdf5fc5c22ec6613449a679d8294c36",
+      "sha256": "34fafffb2d892265646024ea43f3c6b4f5b17e39d1b41713960d880ef0dd8863",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.454Z"
+    },
+    {
+      "action": "artifact_registered",
+      "detail": null,
+      "entry_hash": "f254e479861b37754b462ee0797ad8f8001a75b52b7434ec88644b2ab8e9d109",
+      "module": "report",
+      "path": "report.pdf",
+      "prev_hash": "26cf6fa03a8f60352e2564a8fc49eb2847b839bd5636bbee6f453e52bd7b2893",
+      "sha256": "7fddd9d787d7091fcd18c6315a0067ca1c334dd9b045f391e19ca56f179ba491",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.465Z"
+    },
+    {
+      "action": "evidence_rechecked",
+      "detail": null,
+      "entry_hash": "077455eeee6c26e910a8f6dfe387c428ddca84b7f1c5477531400d8e7424b246",
+      "module": "protect",
+      "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
+      "prev_hash": "aa0679e8905fde896596ac2911cc387fd92dd08cebf740321b9712f896ce9b04",
+      "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.469Z"
+    },
+    {
+      "action": "case_closed",
+      "detail": null,
+      "entry_hash": "e8197b879930595af707094114ebf4b4b023d36f4aa4af535b38e50a13de03e4",
+      "module": "protect",
+      "path": null,
+      "prev_hash": "6a72d86a28e44b9e83ecd0f84fd13d6448ebb7fd4a6fc64c2256e46a4fc47cc9",
+      "sha256": null,
+      "tool": null,
+      "ts_utc": "2026-12-17T14:41:37.470Z"
+    }
+  ],
+  "extract": {
+    "engine": "python-fallback",
+    "zeek_counts": {
+      "conn": 119,
+      "dns": 34,
+      "files": 3,
+      "http": 3,
+      "ssl": 20
+    },
+    "zeek_samples": {
+      "conn": [
+        {
+          "ts": 1689028762.849048,
+          "uid": "CpvPckunq5GzwCE240",
+          "id.orig_h": "0.0.0.0",
+          "id.orig_p": 68,
+          "id.resp_h": "255.255.255.255",
+          "id.resp_p": 67,
+          "proto": "udp",
+          "duration": 0.0,
+          "orig_bytes": 342,
+          "resp_bytes": 0,
+          "conn_state": "S0"
+        },
+        {
+          "ts": 1689028762.850119,
+          "uid": "CtOtolrjn0WLUHC2nY",
+          "id.orig_h": "10.7.10.9",
+          "id.orig_p": 67,
+          "id.resp_h": "255.255.255.255",
+          "id.resp_p": 68,
+          "proto": "udp",
+          "duration": 0.0,
+          "orig_bytes": 317,
+          "resp_bytes": 0,
+          "conn_state": "S0"
+        },
+        {
+          "ts": 1689028762.890162,
+          "uid": "CwsnPIrv8gBb10si0N",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 5353,
+          "id.resp_h": "224.0.0.251",
+          "id.resp_p": 5353,
+          "proto": "udp",
+          "duration": 0.000338,
+          "orig_bytes": 88,
+          "resp_bytes": 0,
+          "conn_state": "S0"
+        },
+        {
+          "ts": 1689028763.096183,
+          "uid": "COKc1uCaZRb1tkjEhn",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 60939,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "duration": 0.000247,
+          "orig_bytes": 58,
+          "resp_bytes": 129,
+          "conn_state": "SF",
+          "service": "dns"
+        },
+        {
+          "ts": 1689028763.099812,
+          "uid": "CgorSuxYo1JjVKMGQz",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 60894,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "duration": 0.00023,
+          "orig_bytes": 53,
+          "resp_bytes": 69,
+          "conn_state": "SF",
+          "service": "dns"
+        }
+      ],
+      "dns": [
+        {
+          "ts": 1689028763.096183,
+          "uid": "COKc1uCaZRb1tkjEhn",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 60939,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "trans_id": 4794,
+          "query": "_ldap._tcp.dc._msdcs.coolweathercoat.com",
+          "qtype": 33,
+          "qtype_name": "SRV",
+          "rcode": 0,
+          "rcode_name": "NOERROR",
+          "answers": []
+        },
+        {
+          "ts": 1689028763.099812,
+          "uid": "CgorSuxYo1JjVKMGQz",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 60894,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "trans_id": 20817,
+          "query": "win-s3wt6lgqfvx.coolweathercoat.com",
+          "qtype": 1,
+          "qtype_name": "A",
+          "rcode": 0,
+          "rcode_name": "NOERROR",
+          "answers": [
+            "10.7.10.9"
+          ]
+        },
+        {
+          "ts": 1689028763.342426,
+          "uid": "C1iw9Dr6dr3i6CKy5K",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 57294,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "trans_id": 51299,
+          "query": "wpad.coolweathercoat.com",
+          "qtype": 1,
+          "qtype_name": "A",
+          "rcode": 3,
+          "rcode_name": "NXDOMAIN",
+          "answers": []
+        },
+        {
+          "ts": 1689028763.463663,
+          "uid": "CEKCOXcTTTGHQPY648",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 57775,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "trans_id": 23474,
+          "query": "_ldap._tcp.Default-First-Site-Name._sites.dc._msdcs.coolweathercoat.com",
+          "qtype": 33,
+          "qtype_name": "SRV",
+          "rcode": 0,
+          "rcode_name": "NOERROR",
+          "answers": []
+        },
+        {
+          "ts": 1689028763.482367,
+          "uid": "CKwiQ3Gb4hJ2kM4URu",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 65353,
+          "id.resp_h": "10.7.10.9",
+          "id.resp_p": 53,
+          "proto": "udp",
+          "trans_id": 7810,
+          "query": "_kerberos._tcp.Default-First-Site-Name._sites.dc._msdcs.coolweathercoat.com",
+          "qtype": 33,
+          "qtype_name": "SRV",
+          "rcode": 0,
+          "rcode_name": "NOERROR",
+          "answers": []
+        }
+      ],
+      "files": [
+        {
+          "ts": 1689028788.375116,
+          "fuid": "FsPKI29vp9kC1rPj4Q",
+          "tx_hosts": [
+            "195.161.114.3"
+          ],
+          "rx_hosts": [
+            "10.7.10.47"
+          ],
+          "conn_uids": [
+            "C8wcFmYgkwta9B7P57"
+          ],
+          "source": "HTTP",
+          "mime_type": "text/html",
+          "filename": "FsPKI29vp9kC1rPj4Q.bin",
+          "seen_bytes": 14,
+          "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612"
+        },
+        {
+          "ts": 1689028788.989366,
+          "fuid": "F29qFCNtHpw4eYQW52",
+          "tx_hosts": [
+            "195.161.114.3"
+          ],
+          "rx_hosts": [
+            "10.7.10.47"
+          ],
+          "conn_uids": [
+            "C8wcFmYgkwta9B7P57"
+          ],
+          "source": "HTTP",
+          "mime_type": "text/html",
+          "filename": "F29qFCNtHpw4eYQW52.bin",
+          "seen_bytes": 14,
+          "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612"
+        },
+        {
+          "ts": 1689028789.319926,
+          "fuid": "F0jnkd6mv445AQuDVt",
+          "tx_hosts": [
+            "92.118.151.9"
+          ],
+          "rx_hosts": [
+            "10.7.10.47"
+          ],
+          "conn_uids": [
+            "CxeCMYh3TycUf27Em5"
+          ],
+          "source": "HTTP",
+          "mime_type": "text/html",
+          "filename": "czx.jpg",
+          "seen_bytes": 169,
+          "sha256": "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523"
+        }
+      ],
+      "http": [
+        {
+          "ts": 1689028787.57963,
+          "uid": "C8wcFmYgkwta9B7P57",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49741,
+          "id.resp_h": "195.161.114.3",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "623start.site",
+          "uri": "/?status=start&av=Windows%20Defender",
+          "user_agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031",
+          "request_body_len": 0,
+          "status_code": 200,
+          "resp_fuids": [
+            "FsPKI29vp9kC1rPj4Q"
+          ]
+        },
+        {
+          "ts": 1689028788.415597,
+          "uid": "C8wcFmYgkwta9B7P57",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49741,
+          "id.resp_h": "195.161.114.3",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "623start.site",
+          "uri": "/?status=install",
+          "user_agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031",
+          "request_body_len": 0,
+          "status_code": 200,
+          "resp_fuids": [
+            "F29qFCNtHpw4eYQW52"
+          ]
+        },
+        {
+          "ts": 1689028789.250647,
+          "uid": "CxeCMYh3TycUf27Em5",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49742,
+          "id.resp_h": "92.118.151.9",
+          "id.resp_p": 80,
+          "method": "GET",
+          "host": "guiatelefonos.com",
+          "uri": "/data/czx.jpg",
+          "user_agent": "",
+          "request_body_len": 0,
+          "status_code": 301,
+          "resp_fuids": [
+            "F0jnkd6mv445AQuDVt"
+          ]
+        }
+      ],
+      "ssl": [
+        {
+          "ts": 1689028773.79592,
+          "uid": "Cqp5qAaHT3QlP4i7rM",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49722,
+          "id.resp_h": "204.79.197.203",
+          "id.resp_p": 443,
+          "version": "TLSv12",
+          "established": true,
+          "server_name": "api.msn.com"
+        },
+        {
+          "ts": 1689028773.961014,
+          "uid": "CKtG65kxfs67XGJVjW",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49723,
+          "id.resp_h": "20.42.65.88",
+          "id.resp_p": 443,
+          "version": "TLSv12",
+          "established": true,
+          "server_name": "v20.events.data.microsoft.com"
+        },
+        {
+          "ts": 1689028774.107767,
+          "uid": "CkGTe2Qmvdx4HL018v",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49724,
+          "id.resp_h": "23.11.231.136",
+          "id.resp_p": 443,
+          "version": "TLSv12",
+          "established": true,
+          "server_name": "assets.msn.com"
+        },
+        {
+          "ts": 1689028774.703619,
+          "uid": "CQvtULjyoN8GjK4Tin",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49725,
+          "id.resp_h": "204.79.197.200",
+          "id.resp_p": 443,
+          "version": "TLSv12",
+          "established": true,
+          "server_name": "www.bing.com"
+        },
+        {
+          "ts": 1689028774.718196,
+          "uid": "CZYEL9TPIJ1sZxitx1",
+          "id.orig_h": "10.7.10.47",
+          "id.orig_p": 49726,
+          "id.resp_h": "13.107.18.254",
+          "id.resp_p": 443,
+          "version": "TLSv12",
+          "established": true,
+          "server_name": "k-ring.msedge.net"
+        }
+      ]
+    },
+    "hosts": [
+      {
+        "ip": "10.7.10.47",
+        "hostname": "DESKTOP-9PEA63H",
+        "mac": "80:86:5b:ab:1e:c4",
+        "role": "local_host",
+        "user_agents": [
+          "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031"
+        ],
+        "alerts": 2
+      },
+      {
+        "ip": "195.161.114.3",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 1
+      },
+      {
+        "ip": "92.118.151.9",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 1
+      },
+      {
+        "ip": "0.0.0.0",
+        "hostname": "DESKTOP-9PEA63H",
+        "mac": "80:86:5b:ab:1e:c4",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "10.7.10.1",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "local_host",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "10.7.10.255",
+        "hostname": "",
+        "mac": "",
+        "role": "local_host",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "10.7.10.9",
+        "hostname": "",
+        "mac": "10:98:36:f4:95:c1",
+        "role": "dns_server",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.18.254",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.21.200",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.246.57",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.42.254",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.5.88",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.107.6.163",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "13.66.14.83",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "152.199.24.163",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "194.26.135.119",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "20.42.65.88",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "20.7.1.246",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "204.79.197.200",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "204.79.197.203",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "204.79.197.222",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "224.0.0.22",
+        "hostname": "",
+        "mac": "",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "224.0.0.251",
+        "hostname": "",
+        "mac": "",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "23.11.231.136",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "23.218.232.189",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "255.255.255.255",
+        "hostname": "",
+        "mac": "",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "52.108.8.254",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "52.248.96.54",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      },
+      {
+        "ip": "72.21.81.200",
+        "hostname": "",
+        "mac": "00:b0:64:98:ad:54",
+        "role": "external",
+        "user_agents": [],
+        "alerts": 0
+      }
+    ],
+    "http_objects": [
+      {
+        "zeek_uid": "C8wcFmYgkwta9B7P57",
+        "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
+        "filename": "FsPKI29vp9kC1rPj4Q.bin",
+        "quarantine_file": "FsPKI29vp9kC1rPj4Q.bin.quarantine",
+        "mime_type": "text/html",
+        "size_bytes": 14,
+        "uri": "/?status=start&av=Windows%20Defender",
+        "decrypted_tls": false
+      },
+      {
+        "zeek_uid": "C8wcFmYgkwta9B7P57",
+        "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
+        "filename": "F29qFCNtHpw4eYQW52.bin",
+        "quarantine_file": "F29qFCNtHpw4eYQW52.bin.quarantine",
+        "mime_type": "text/html",
+        "size_bytes": 14,
+        "uri": "/?status=install",
+        "decrypted_tls": false
+      },
+      {
+        "zeek_uid": "CxeCMYh3TycUf27Em5",
+        "sha256": "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523",
+        "filename": "czx.jpg",
+        "quarantine_file": "F0jnkd6mv445AQuDVt.bin.quarantine",
+        "mime_type": "text/html",
+        "size_bytes": 169,
+        "uri": "/data/czx.jpg",
+        "decrypted_tls": false
+      }
+    ],
+    "packet_count": 2491,
+    "sample_packets": [
+      {
+        "frame_number": 1,
+        "ts_utc": "2023-07-10T22:39:22.849048Z",
+        "src_ip": "0.0.0.0",
+        "dst_ip": "255.255.255.255",
+        "src_port": 68,
+        "dst_port": 67,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CpvPckunq5GzwCE240",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 2,
+        "ts_utc": "2023-07-10T22:39:22.850119Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "255.255.255.255",
+        "src_port": 67,
+        "dst_port": 68,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CtOtolrjn0WLUHC2nY",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 3,
+        "ts_utc": "2023-07-10T22:39:22.882112Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.22",
+        "src_port": 0,
+        "dst_port": 0,
+        "proto": "other",
+        "tcp_stream": null,
+        "zeek_uid": null,
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 4,
+        "ts_utc": "2023-07-10T22:39:22.883763Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.22",
+        "src_port": 0,
+        "dst_port": 0,
+        "proto": "other",
+        "tcp_stream": null,
+        "zeek_uid": null,
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 5,
+        "ts_utc": "2023-07-10T22:39:22.889049Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.22",
+        "src_port": 0,
+        "dst_port": 0,
+        "proto": "other",
+        "tcp_stream": null,
+        "zeek_uid": null,
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 6,
+        "ts_utc": "2023-07-10T22:39:22.889224Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.22",
+        "src_port": 0,
+        "dst_port": 0,
+        "proto": "other",
+        "tcp_stream": null,
+        "zeek_uid": null,
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 7,
+        "ts_utc": "2023-07-10T22:39:22.890162Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.251",
+        "src_port": 5353,
+        "dst_port": 5353,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CwsnPIrv8gBb10si0N",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 8,
+        "ts_utc": "2023-07-10T22:39:22.890500Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "224.0.0.251",
+        "src_port": 5353,
+        "dst_port": 5353,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CwsnPIrv8gBb10si0N",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 13,
+        "ts_utc": "2023-07-10T22:39:23.096183Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 60939,
+        "dst_port": 53,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "COKc1uCaZRb1tkjEhn",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 14,
+        "ts_utc": "2023-07-10T22:39:23.096430Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 53,
+        "dst_port": 60939,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "COKc1uCaZRb1tkjEhn",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 15,
+        "ts_utc": "2023-07-10T22:39:23.099812Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 60894,
+        "dst_port": 53,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CgorSuxYo1JjVKMGQz",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 16,
+        "ts_utc": "2023-07-10T22:39:23.100042Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 53,
+        "dst_port": 60894,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CgorSuxYo1JjVKMGQz",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 17,
+        "ts_utc": "2023-07-10T22:39:23.106836Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 60896,
+        "dst_port": 389,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "C52WyYcpcAoqNssIyG",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 18,
+        "ts_utc": "2023-07-10T22:39:23.107196Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 389,
+        "dst_port": 60896,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "C52WyYcpcAoqNssIyG",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 19,
+        "ts_utc": "2023-07-10T22:39:23.138160Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.255",
+        "src_port": 137,
+        "dst_port": 137,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CovYUIAYWogcKCpUN2",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": "DESKTOP-9PEA63H",
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 20,
+        "ts_utc": "2023-07-10T22:39:23.138413Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.255",
+        "src_port": 137,
+        "dst_port": 137,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CovYUIAYWogcKCpUN2",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": "COOLWEATHERCOAT",
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 21,
+        "ts_utc": "2023-07-10T22:39:23.174507Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 60898,
+        "dst_port": 389,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CFMShLG6Kv5GkQIGty",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 22,
+        "ts_utc": "2023-07-10T22:39:23.174896Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 389,
+        "dst_port": 60898,
+        "proto": "udp",
+        "tcp_stream": null,
+        "zeek_uid": "CFMShLG6Kv5GkQIGty",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 23,
+        "ts_utc": "2023-07-10T22:39:23.179258Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 49668,
+        "dst_port": 389,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 24,
+        "ts_utc": "2023-07-10T22:39:23.179458Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 389,
+        "dst_port": 49668,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 25,
+        "ts_utc": "2023-07-10T22:39:23.179606Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 49668,
+        "dst_port": 389,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 26,
+        "ts_utc": "2023-07-10T22:39:23.179756Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 49668,
+        "dst_port": 389,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 27,
+        "ts_utc": "2023-07-10T22:39:23.180010Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 389,
+        "dst_port": 49668,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 28,
+        "ts_utc": "2023-07-10T22:39:23.180013Z",
+        "src_ip": "10.7.10.9",
+        "dst_ip": "10.7.10.47",
+        "src_port": 389,
+        "dst_port": 49668,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "10:98:36:f4:95:c1",
+        "nbns_name": null,
+        "kerberos_client": null
+      },
+      {
+        "frame_number": 29,
+        "ts_utc": "2023-07-10T22:39:23.180222Z",
+        "src_ip": "10.7.10.47",
+        "dst_ip": "10.7.10.9",
+        "src_port": 49668,
+        "dst_port": 389,
+        "proto": "tcp",
+        "tcp_stream": 0,
+        "zeek_uid": "CP0SuTe2pd1yrE4FX8",
+        "src_mac": "80:86:5b:ab:1e:c4",
+        "nbns_name": null,
+        "kerberos_client": null
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "alert_id": "A-0001",
+      "type": "http_c2",
+      "label": "Komunikasi C2 / Staging HTTP",
+      "severity": "high",
+      "score": 85,
+      "src": "10.7.10.47",
+      "dst": "195.161.114.3:80",
+      "start_utc": "2023-07-10T22:39:47.371895Z",
+      "end_utc": "2023-07-10T22:39:49.034584Z",
+      "attack": [
+        "T1071.001",
+        "T1059.001"
+      ],
+      "reasons": [
+        "User-Agent scripting/LOLBin (Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031) pada HTTP eksternal ke 623start.site/?status=start&av=Windows%20Defender",
+        "parameter recon/staging AV terdeteksi pada URI HTTP eksternal (623start.site/?status=start&av=Windows%20Defender)",
+        "User-Agent scripting/LOLBin (Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.19041.3031) pada HTTP eksternal ke 623start.site/?status=install",
+        "parameter recon/staging AV terdeteksi pada URI HTTP eksternal (623start.site/?status=install)"
+      ],
+      "zeek_uid": [
+        "C8wcFmYgkwta9B7P57"
+      ],
+      "frame_number": [
+        1354,
+        1355,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362,
+        1363
+      ],
+      "wireshark_filter": "frame.number in {1354..1363}"
+    },
+    {
+      "alert_id": "A-0002",
+      "type": "http_c2",
+      "label": "Komunikasi C2 / Staging HTTP",
+      "severity": "high",
+      "score": 78,
+      "src": "10.7.10.47",
+      "dst": "92.118.151.9:80",
+      "start_utc": "2023-07-10T22:39:49.193840Z",
+      "end_utc": "2023-07-10T22:39:49.364110Z",
+      "attack": [
+        "T1105",
+        "T1036"
+      ],
+      "reasons": [
+        "unduhan berkamuflase ekstensi media/dokumen ke guiatelefonos.com/data/czx.jpg (User-Agent kosong; MIME respons text/html)"
+      ],
+      "zeek_uid": [
+        "CxeCMYh3TycUf27Em5"
+      ],
+      "frame_number": [
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1373
+      ],
+      "wireshark_filter": "frame.number in {1366..1371, 1373}"
+    }
+  ],
+  "agent": {
+    "available": true,
+    "mode": "off",
+    "requested_mode": "off",
+    "status": "ok",
+    "truncated": false,
+    "tool_calls": 1,
+    "handoff_verified": true,
+    "handoff_error": null,
+    "verified_count": 2,
+    "rejected_count": 0,
+    "findings": [
+      {
+        "verified": true,
+        "claim": "2023-07-10T22:39:47.371895Z | Indikasi komunikasi C2 / staging HTTP pada koneksi dari 10.7.10.47 ke 195.161.114.3. Domain pada UID ini: 623start.site. SHA-256 pada UID ini: abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612.",
+        "citations": [
+          "A-0001",
+          "C8wcFmYgkwta9B7P57",
+          "frame 1354",
+          "10.7.10.47",
+          "195.161.114.3",
+          "623start.site",
+          "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612"
+        ],
+        "attack": [
+          "T1071.001",
+          "T1059.001"
+        ],
+        "tactic": "Command and Control",
+        "alert_id": "A-0001",
+        "start_utc": "2023-07-10T22:39:47.371895Z",
+        "src": "10.7.10.47",
+        "dst": "195.161.114.3",
+        "zeek_uid": "C8wcFmYgkwta9B7P57",
+        "frame_number": 1354,
+        "filter": "frame.number in {1354}",
+        "domain": "623start.site",
+        "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612"
+      },
+      {
+        "verified": true,
+        "claim": "2023-07-10T22:39:49.193840Z | Indikasi komunikasi C2 / staging HTTP pada koneksi dari 10.7.10.47 ke 92.118.151.9. Domain pada UID ini: guiatelefonos.com. SHA-256 pada UID ini: 5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523. Urutan waktu pada IP sumber yang sama dengan A-0001 (1.821945 detik sebelumnya).",
+        "citations": [
+          "A-0002",
+          "CxeCMYh3TycUf27Em5",
+          "frame 1366",
+          "10.7.10.47",
+          "92.118.151.9",
+          "guiatelefonos.com",
+          "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523",
+          "A-0001",
+          "C8wcFmYgkwta9B7P57",
+          "frame 1354"
+        ],
+        "attack": [
+          "T1105",
+          "T1036"
+        ],
+        "tactic": "Command and Control",
+        "alert_id": "A-0002",
+        "start_utc": "2023-07-10T22:39:49.193840Z",
+        "src": "10.7.10.47",
+        "dst": "92.118.151.9",
+        "zeek_uid": "CxeCMYh3TycUf27Em5",
+        "frame_number": 1366,
+        "filter": "frame.number in {1366}",
+        "domain": "guiatelefonos.com",
+        "sha256": "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523",
+        "previous_alert_id": "A-0001",
+        "relation": {
+          "basis": "sequence",
+          "elapsed_seconds": 1.821945
+        }
+      }
+    ],
+    "trace": [
+      {
+        "event": "tool",
+        "step": 1,
+        "ts_utc": "2026-12-17T14:41:37.165830Z",
+        "tool": "query_alerts",
+        "args": {
+          "limit": 100
+        },
+        "status": "ok",
+        "count": 2
+      },
+      {
+        "event": "finish",
+        "ts_utc": "2026-12-17T14:41:37.176613Z",
+        "mode": "off",
+        "status": "ok",
+        "verified": 2,
+        "rejected": 0
+      }
+    ],
+    "trace_count": 2,
+    "trace_sha256": "699df8abdc992b343fc9d873d913e0a61aa411d33068307910f55b92f3edff35",
+    "inference": []
+  },
+  "report": {
+    "has_html": true,
+    "has_pdf": true,
+    "html_url": "./artifacts/bench-unit42-quiz/timeline.html",
+    "pdf_url": "./artifacts/bench-unit42-quiz/report.pdf"
+  },
+  "azure_meta": null,
+  "nodes": [
+    {
+      "id": "collect",
+      "step": "1",
+      "title": "Collect",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "2497 paket",
+      "subtitle": "2023-07-Unit42-Wireshark-quiz.pcap"
+    },
+    {
+      "id": "protect",
+      "step": "2",
+      "title": "Protect",
+      "owner": "Nisrina",
+      "status": "pass",
+      "badge": "LULUS",
+      "metric": "22 entri",
+      "subtitle": "19 berkas dicek"
+    },
+    {
+      "id": "extract",
+      "step": "3",
+      "title": "Extract",
+      "owner": "Atha",
+      "status": "done",
+      "badge": "SELESAI",
+      "metric": "179 log Zeek",
+      "subtitle": "29 host, 3 objek HTTP"
+    },
+    {
+      "id": "detect",
+      "step": "4",
+      "title": "Detect",
+      "owner": "Oscar",
+      "status": "alert",
+      "badge": "2 ALERT",
+      "metric": "4 teknik ATT&CK",
+      "subtitle": "Tertinggi: HIGH"
+    },
+    {
+      "id": "agent",
+      "step": "5b",
+      "title": "Triage & Verifier",
+      "owner": "Arya",
+      "status": "pass",
+      "badge": "TERVERIFIKASI",
+      "metric": "2 lulus / 0 ditolak",
+      "subtitle": "Mode: off"
+    },
+    {
+      "id": "report",
+      "step": "5",
+      "title": "Report",
+      "owner": "Nisrina",
+      "status": "done",
+      "badge": "PDF & HTML",
+      "metric": "timeline.html + report.pdf",
+      "subtitle": "Siap dibuka luring"
+    },
+    {
+      "id": "azure",
+      "step": "Cloud",
+      "title": "Azure Vault",
+      "owner": "Atha / Tim",
+      "status": "idle",
+      "badge": "LOKAL SAJA",
+      "metric": "stnfpkel3ev1212",
+      "subtitle": "Kasus lokal"
+    }
+  ],
+  "terminal_views": {
+    "collect": {
+      "title": "1. Collect (Akuisisi PCAP & Manifest)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb submit 2023-07-Unit42-Wireshark-quiz.pcap --case bench-unit42-quiz",
+      "local_cmd": "python -m nfp run --pcap 2023-07-Unit42-Wireshark-quiz.pcap --out cases/bench-unit42-quiz",
+      "output_lines": [
+        "file             : 2023-07-Unit42-Wireshark-quiz.pcap",
+        "format           : pcap (1419604 bytes)",
+        "packets          : 2497",
+        "window_utc       : 2023-07-10T22:39:22.849048Z .. 2023-07-10T22:39:58.364177Z",
+        "keylog_source    : none",
+        "extractor_engine : python-fallback",
+        "evidence_sha256  : 7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e"
+      ]
+    },
+    "protect": {
+      "title": "2. Protect (Verifikasi Rantai SHA-256 RFC 3227)",
+      "shell_label": "wb-arya@rg-nfp-app | custody",
+      "azure_cmd": "wb verify bench-unit42-quiz",
+      "local_cmd": "python -m nfp verify --case cases/bench-unit42-quiz --head 8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+      "output_lines": [
+        "Kasus        : cases/bench-unit42-quiz",
+        "Entri log    : 22",
+        "Berkas dicek : 19",
+        "Hash akhir   : 8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+        "STATUS       : LULUS (case_closed)",
+        "",
+        "# --- Tail custody.jsonl ---",
+        "2026-12-17T14:41:37.195Z | artifact_registered  | agent    | agent_trace.jsonl",
+        "2026-12-17T14:41:37.212Z | artifact_registered  | agent    | agent_findings.json",
+        "2026-12-17T14:41:37.454Z | artifact_registered  | report   | timeline.html",
+        "2026-12-17T14:41:37.465Z | artifact_registered  | report   | report.pdf",
+        "2026-12-17T14:41:37.469Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
+        "2026-12-17T14:41:37.470Z | case_closed          | protect  | -"
+      ]
+    },
+    "extract": {
+      "title": "3. Extract (Zeek + tshark + SQLite)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "wb replay bench-unit42-quiz",
+      "local_cmd": "python -m nfp run --pcap 2023-07-Unit42-Wireshark-quiz.pcap --out cases/bench-unit42-quiz --engine auto",
+      "output_lines": [
+        "engine           : python-fallback",
+        "zeek/conn.log : 119 rows",
+        "zeek/dns.log : 34 rows",
+        "zeek/files.log : 3 rows",
+        "zeek/http.log : 3 rows",
+        "zeek/ssl.log : 20 rows",
+        "hosts.json       : 29 hosts",
+        "http_objects     : 3 quarantined files",
+        "packets.sqlite   : 2491 frames indexed",
+        "",
+        "# --- Sample packets.sqlite (first 5 frames) ---",
+        "frame=1 ts=2023-07-10T22:39:22.849048Z 0.0.0.0:68 -> 255.255.255.255:67 (udp)",
+        "frame=2 ts=2023-07-10T22:39:22.850119Z 10.7.10.9:67 -> 255.255.255.255:68 (udp)",
+        "frame=3 ts=2023-07-10T22:39:22.882112Z 10.7.10.47:0 -> 224.0.0.22:0 (other)",
+        "frame=4 ts=2023-07-10T22:39:22.883763Z 10.7.10.47:0 -> 224.0.0.22:0 (other)",
+        "frame=5 ts=2023-07-10T22:39:22.889049Z 10.7.10.47:0 -> 224.0.0.22:0 (other)"
+      ]
+    },
+    "detect": {
+      "title": "4. Detect (Rule Deterministik & JA4 Watchlist)",
+      "shell_label": "wb-arya@rg-nfp-app | rules",
+      "azure_cmd": "wb rules list && wb status",
+      "local_cmd": "python -m nfp detect --case cases/bench-unit42-quiz",
+      "output_lines": [
+        "total_alerts : 2",
+        "[HIGH    ] A-0001 http_c2 10.7.10.47 -> 195.161.114.3:80 | ATT&CK=T1071.001,T1059.001 | frame.number in {1354..1363}",
+        "[HIGH    ] A-0002 http_c2 10.7.10.47 -> 92.118.151.9:80 | ATT&CK=T1105,T1036 | frame.number in {1366..1371, 1373}"
+      ]
+    },
+    "agent": {
+      "title": "5b. Forensic Triage Agent & Citation Verifier",
+      "shell_label": "nfp-agent@local | ollama",
+      "azure_cmd": "python -m nfp triage --case cases/bench-unit42-quiz --ai-mode local",
+      "local_cmd": "python -m nfp ask --case cases/bench-unit42-quiz --query \"Ringkas kill-chain host terdampak\" --ai-mode local",
+      "output_lines": [
+        "mode             : off (requested=off)",
+        "handoff_verified : True",
+        "verified_claims  : 2",
+        "rejected_claims  : 0",
+        "tool_calls       : 1",
+        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T14:41:37.165830Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 2}",
+        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T14:41:37.176613Z\", \"mode\": \"off\", \"status\": \"ok\", \"verified\": 2, \"rejected\": 0}"
+      ]
+    },
+    "quarantine": {
+      "title": "Audit 5b (Karantina Klaim Ditolak Verifier)",
+      "shell_label": "nfp-verifier@local | quarantine",
+      "azure_cmd": "python -m nfp verify --case cases/bench-unit42-quiz",
+      "local_cmd": "python -m nfp triage --case cases/bench-unit42-quiz --ai-mode off --out cases/bench-unit42-quiz-audit",
+      "output_lines": [
+        "quarantined_claims : 0",
+        "Tidak ada klaim dikarantina pada kasus ini."
+      ]
+    },
+    "report": {
+      "title": "5. Report (Corporate DFIR PDF & Timeline HTML)",
+      "shell_label": "nfp-report@local | pdf+html",
+      "azure_cmd": "wb cases bench-unit42-quiz",
+      "local_cmd": "python -m nfp report --case cases/bench-unit42-quiz",
+      "output_lines": [
+        "timeline.html : TERSEDIA",
+        "report.pdf    : TERSEDIA",
+        "integrity     : LULUS",
+        "alerts        : 2",
+        "verified_5b   : 2"
+      ]
+    },
+    "azure": {
+      "title": "Cloud Vault (Azure Blob WORM, job-nfp & wb-arya)",
+      "shell_label": "wb-arya@rg-nfp-app | job-nfp",
+      "azure_cmd": "az containerapp job execution list -n job-nfp -g rg-nfp-app -o table && wb cases bench-unit42-quiz",
+      "local_cmd": "python -m nfp azure status && python -m nfp azure list",
+      "output_lines": [
+        "storage_account : rg-nfp-evidence / stnfpkel3ev1212",
+        "status          : Kasus lokal (belum diimpor dari container cases Azure)",
+        "petunjuk        : wb submit 2023-07-Unit42-Wireshark-quiz.pcap --case bench-unit42-quiz"
+      ]
+    }
+  }
+}
