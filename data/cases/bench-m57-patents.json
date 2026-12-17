@@ -18,7 +18,7 @@
     "status": "LULUS",
     "entries": 20,
     "files_checked": 17,
-    "head": "3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+    "head": "b0a3addea18ff7efc48af2b2d7b8f56e0a0294a301c3e659214c93e75566d0ac",
     "problems": [],
     "warnings": [],
     "closed": true,
@@ -28,222 +28,222 @@
     {
       "action": "evidence_registered",
       "detail": "pcap",
-      "entry_hash": "ddc4dc4972db906bdee2f2a72c274e5a133b871b56ba578858d527c8884e6401",
+      "entry_hash": "2af5b2fad3f2e530a924e8cc703e29bf352f07d0d07c7aa71705d9f4408bc33b",
       "module": "protect",
       "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
       "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
       "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.944Z"
+      "ts_utc": "2026-12-17T15:27:07.210Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "dc62de881f2acc7e4a3733d793da4b04c64296899c548605dce2c97a1491892f",
+      "entry_hash": "6e34d3c96d789a302ca312e6a68809937e94ec9b405ccd9fa1fe670f8b1c72f9",
       "module": "collect",
       "path": "working/evidence.pcap",
-      "prev_hash": "696b435fcc526f6fbdcbb811b39a6db5dcc7abcd6c2d11e8f0b05e4c340d2173",
+      "prev_hash": "89861b667d57bbc8c06d5a3535f0bbb1e808aa42cc553435f2d3cb8aeb3e0d3e",
       "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.958Z"
+      "ts_utc": "2026-12-17T15:27:07.232Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "90eea09f614bbf8f15d0467441a676873c163af32c1b93bd3c9702dc0284fa8a",
+      "entry_hash": "7c557fd2f5efd4d5111da5d47a3017e966c78a3d55dd9625529d42347013afa7",
       "module": "collect",
       "path": "manifest.json",
-      "prev_hash": "75ffc443c02111630b9cbc991602d1345f746453a684a29bbbc48e62129551f8",
+      "prev_hash": "3e88a7443c2f22be34f4c2711be50945266580a98c97fcb8b44c7cee8248f082",
       "sha256": "1bf7844355b85a23413b94f48dc1309ef9d059afd65d4319609a629c73062330",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.962Z"
+      "ts_utc": "2026-12-17T15:27:07.252Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "0d57ff5577acc98a321a4e68089eac61f8fa30593a11134f68800f8dd0990be8",
+      "entry_hash": "7b457c416ad3641e4009ea168049dc42c8f91a631225764de308953f23244ed3",
       "module": "extract",
       "path": "zeek/conn.log",
-      "prev_hash": "ac5d0bb0fe731aaad8acc83dcfa5e11d8c2b6d913a5a8a17fd36fdf7265a5957",
+      "prev_hash": "5347d88452827a786d45ff29265daae1775eb3d7fd927713f0692c42dcb31e65",
       "sha256": "1c151bc51b8dabd455385ba300481f5c8fea88cf9ccd9265742fe0b00a6bf421",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.992Z"
+      "ts_utc": "2026-12-17T15:27:07.297Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "428ad59480744b9d8de5aa4502774e9d9fba8227cf38c135e3aac425cc6899af",
+      "entry_hash": "7d81346594b7b962a6bf41cb52a18390ca6cd8cab961dafee0500dfb8db52b2f",
       "module": "extract",
       "path": "zeek/dns.log",
-      "prev_hash": "7f2de7e50d8682b14f3791f6db245ac24e71f1b1cd771e40f5b2356f2f748459",
+      "prev_hash": "90fbb0fc0c3c7dd9a5f22ed4691896fb79791d3449e6675c4053383fbeed610d",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.994Z"
+      "ts_utc": "2026-12-17T15:27:07.298Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "0a1de2622ffc015b218901e05cad2d18c8942e27976df7a06a69f10253380e87",
+      "entry_hash": "9fce2156de6164e32f4f39d51fa428c726b928f03916d08060f4fe9532ce522c",
       "module": "extract",
       "path": "zeek/files.log",
-      "prev_hash": "416a42e016ce0d9bbb8ead7646e6dbd6b05bce27353c2379428002ac6c5b5871",
+      "prev_hash": "ebf89ea53be2728059e2d60cf99857415ed6cb5678bc5066ca1e966c4fabae20",
       "sha256": "bfc16b462a58ba80c20fb6728d7461c3cdb438ef3226aa95ea06cff04fe53307",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.005Z"
+      "ts_utc": "2026-12-17T15:27:07.304Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "4361047791c287ccc9793eda35cd9533b66daddd454f24d6945a94a2712af355",
+      "entry_hash": "7a3b4ca450006fac8a72493f326c62e3a484979511695057366973f91d475ca9",
       "module": "extract",
       "path": "zeek/http.log",
-      "prev_hash": "f5c57e1f3510750ce5e471bd3205c4485b9e90ab6498de2b7310cf9bb2042a61",
+      "prev_hash": "e9e2e42ef76fc67cd3f629650b2449a0e74c5da691b8287cd741e7e9b5891cd2",
       "sha256": "683598110720b1227ee70ccdd98f129bfa7d89df2068b9e4e54e5225e7570693",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.018Z"
+      "ts_utc": "2026-12-17T15:27:07.310Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "221cdc004e5613e828d92ecc3b166e49610a56ed916d20890f872ecf17d23d92",
+      "entry_hash": "41d0c5f2bc89035a7a7b336207daf9b1dfe0058699374fef3385c6269fb579ed",
       "module": "extract",
       "path": "zeek/ssl.log",
-      "prev_hash": "ffc0d04d6c41cd3018982ce51ed76d699365ee55acfb75b7968d760621d1124c",
+      "prev_hash": "bdc125b63823dfd8d3e6c2ceb35668fca0c9b1a6e9512b28d8c24934c1cab9d7",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.019Z"
+      "ts_utc": "2026-12-17T15:27:07.311Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "f7575dd605d0aba5c51f8064c3bf3c1fd974854cf0daff5c59ce9469e029668f",
+      "entry_hash": "09716791a4d853d60a10d7c63d7f44e18411c735b44c0d197230045cd8a7eb17",
       "module": "extract",
       "path": "hosts.json",
-      "prev_hash": "457ae9c371af7e0e294aa6023e35610abeb976f1d00d9365230e2762e55e73b2",
+      "prev_hash": "5c9e8815bebc64f52bb07c8dee964e1c037b478e4e47f9a90b2cf0fd1a661e9f",
       "sha256": "da002338e6829996f0a638c547f7d16eb2b98290e3fbf7fe82933c62be2bf9dd",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.034Z"
+      "ts_utc": "2026-12-17T15:27:07.316Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "dc5d11377f57a61682560edcb96cd829c753e19b76c83e5bae12df0217e4de35",
+      "entry_hash": "298befe9f07115d7e885e774995974cff1b60dbf50102f642b19bf24e2a075fe",
       "module": "extract",
       "path": "http_objects/FsjohGIt3Yrp3nL07o.bin.quarantine",
-      "prev_hash": "c8d26b1961713cb9b09d9dc10023941c573d4f15f651f186e5cc439b9e3398b3",
+      "prev_hash": "b6b8e0a28de6c7b54de5e18038c6d72ba6b2cad64ad77b9f53762f11d9af90fb",
       "sha256": "43193538d092254266211b56d2c85092e69cb711dc1c4f017033685697777b76",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.048Z"
+      "ts_utc": "2026-12-17T15:27:07.319Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "2499dae80878f071314b722c2d6d12513bbccec5aee4934d06d969fab9a9026d",
+      "entry_hash": "8811ad2f481e70f49d27207aef602d012ae198534ddc34058d879d9ab53e7bd8",
       "module": "extract",
       "path": "http_objects/index.json",
-      "prev_hash": "cea001f9aaba7d9fcdafaa192ec59df28b87dc9021b0b767dfde4943fd1445cc",
-      "sha256": "3a78431797ad222bf029409bd827e0e13a2bb561df055e5c88092caca60c7537",
+      "prev_hash": "efe3c8a55b6425f87e42b544d63784771b9aa5b27a9f2d17f28f0a8a7ee36718",
+      "sha256": "82f00d018e539abff43bea7016a013da9bb26d146b27879d30734cde81ed5ae0",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.061Z"
+      "ts_utc": "2026-12-17T15:27:07.324Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "a5ff37dd0ecbebcdcb34ffbc09f717b5fa34f5638036585cb0b63cbcf4c18175",
+      "entry_hash": "0e551c0446ffd49ddb4b599250d0df01f3e19c9878c19a4957930d256003cee1",
       "module": "extract",
       "path": "packets.sqlite",
-      "prev_hash": "faa2743e4d21c067976429346a8c85d81785b9da647f093680f352b37a8f90aa",
+      "prev_hash": "46b1cd46458a9b0d3ca806a28cb37d7055379d92be703195604e4ad56c0d6591",
       "sha256": "e14f3b6e2c42388605a28db572874605f9d89c983ca34f5b3b78b7310033b5a9",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.064Z"
+      "ts_utc": "2026-12-17T15:27:07.326Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "bd5d754c9b7b2af75ad6cf181b321c5730a59a0ac2347f42f63d7ef9595ea840",
+      "entry_hash": "54f48a138ccb352957943283986b9a4a9eb0995adccab177fa40932815dd4669",
       "module": "extract",
       "path": "manifest.json",
-      "prev_hash": "f3f5ee76cbfbfc8b5261a664f1394f3f7b3c4c8966b4ddcf84a9555afd8170b1",
+      "prev_hash": "aafe04ac06d12ae551c03a3144e58c98cc1649624879761dcc86cdbbbaa96fed",
       "sha256": "7cf2761cac5110037fe9160eeefc3d4faca5794a55e1ff2a8a1412fc349f93d2",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:38.067Z"
+      "ts_utc": "2026-12-17T15:27:07.340Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "bb2bcf99ec6212de69577e6f5f83e11b23b4499ce440a862cb9f162edca1baeb",
+      "entry_hash": "749d5e5560aedfbed5309a77b3ba2f2418b4d37306c08ae09cbd7e5cd69cc02c",
       "module": "detect",
       "path": "alerts.json",
-      "prev_hash": "fb3eccb86d2c52d7a97192a9ac7e566c1c0b7f72653df1d0b5946d05d6b7db68",
+      "prev_hash": "53769992abe029a8f844e440a914394c91d15317b286b1801e33a106a57a39a9",
       "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.072Z"
+      "ts_utc": "2026-12-17T15:27:07.343Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "75e62731b43bc4b5eed1291830bc6af49da720ef51e1503c06c8c0b7fc6ec8ce",
+      "entry_hash": "47c3a51bff7282fbeaf1db1c1bc9c4840c2b0981caa80da9ba787a05039bf057",
       "module": "agent",
       "path": "agent_trace.jsonl",
-      "prev_hash": "a2e8804bd490f3c859c00cf7208ba811f20355e497addf07a35dd2605d2459de",
-      "sha256": "5ec34dc5549201a427b333975344e314abcc86e51a6ae19da6a497fe446fd47a",
+      "prev_hash": "38434e71cefa28a55361bfdf19b72cfd117f5f4dffee66e01483c602bec2146b",
+      "sha256": "c0727d28fcac80ab905cf55ad22ff5c7bc545eb74392996b087328925c83a651",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.104Z"
+      "ts_utc": "2026-12-17T15:27:07.379Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "0af4eb3280457ec0ce35aa6c34a8343b978d3f1b44238c95942345c3c4c8c14d",
+      "entry_hash": "d471e15cc324dc0000bd4ce9913d6b06d2114252e67005c7f05d1f156db8a99f",
       "module": "agent",
       "path": "agent_findings.json",
-      "prev_hash": "8eb92d45d84472c4f85330b93a05bef447894816ddf506dfbbf47efb0c61171f",
-      "sha256": "a3d4c2d8556da4f0d4ae32fb7d63d48bd7f8bcea879cabea058e2eb951bf5015",
+      "prev_hash": "d8b4bc5b2bcb92447f6bb512872e8e41e903ba696e0fa048fb9803273ac40673",
+      "sha256": "7807fad2df3c894b13f74570bd39a132f74ada33f392802079534a1d0ccb6bea",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.122Z"
+      "ts_utc": "2026-12-17T15:27:07.397Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "41f55279dea861c20e22467b7f5e0b19df8fccea7fdfda5e1097f663cd3c309a",
+      "entry_hash": "78454dca16490f43bca5f1acf2468c4a44a71b155c68597068d45704d16351fb",
       "module": "report",
       "path": "timeline.html",
-      "prev_hash": "34ed0ee2b6d650d3638dde4f3ef5549acd60f5c5283b66b65b08e0001756136c",
-      "sha256": "21623ab7250851bee5d7b46bf20d9d7642987d86a5e25c6885994b1d630f776f",
+      "prev_hash": "4a6a9397e36561318eaeade8fb94849bcce101a4ede818722342c626b2cf3e39",
+      "sha256": "63ed5ea326fc343a0de4d728026a82e0a1d0e6fb2783d870f21ed586f02ef3f6",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.231Z"
+      "ts_utc": "2026-12-17T15:27:07.535Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "88e092322b9c7ce8e69bc1284077b4a972d789338f08ce78b30be36998d94558",
+      "entry_hash": "8476786f74972054d25293d637c62008ade4e913bc9627e625e124d804ce042d",
       "module": "report",
       "path": "report.pdf",
-      "prev_hash": "b0c5947b5868f671a6fc2f3f7553181384935fb0b08dfb13808e9fa3e2fdae1c",
-      "sha256": "c5a56ad10007977d0f365af15cd2e8420833dad198496f40063a5b367991c568",
+      "prev_hash": "4760be7613afbcc3ec8c9d4dfce1a381d8352aec29ab30fdd80c767d4852247c",
+      "sha256": "4fdc38eeeb42b7c6ab97195fd3cae091d8ba30f3598a20dd56900dc9d0ffe231",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.251Z"
+      "ts_utc": "2026-12-17T15:27:07.558Z"
     },
     {
       "action": "evidence_rechecked",
       "detail": null,
-      "entry_hash": "1cd8ebf8ed1d8a124357e4d2717909eb15e2f69cccb21510a89e8cda3748077c",
+      "entry_hash": "2cf13870098e80210e8abad9c8619875337d1049f77bf596a49733983591beaf",
       "module": "protect",
       "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
-      "prev_hash": "a097a519866434829c5472fe5562d2c95473acd7f0e7d5caed2285011e5a3238",
+      "prev_hash": "56ab6f2fe79a6a631b201e1127d3521e1c495a2950ec66f1196e9039fea3f16a",
       "sha256": "958b8d8d14d789eaa5b5e5d6b9cb042828bba336f0eaa4cfad003d570bfad894",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.252Z"
+      "ts_utc": "2026-12-17T15:27:07.560Z"
     },
     {
       "action": "case_closed",
       "detail": null,
-      "entry_hash": "b2950c6637833234d1e84ece1b645f56a5723e22a1230f6839901c859c6a2a41",
+      "entry_hash": "471d2b171dd0871455a80d129e31009cb63c064c063cc0cd84e4016077442a47",
       "module": "protect",
       "path": null,
-      "prev_hash": "a80be1cbd9d19530a8fa4a258b64298108a5e8575b2ad8464b29c788e8c6def9",
+      "prev_hash": "83dc0d2046754703137dbbc098d19fd4475eab439dda62cc876b345500e4a7b7",
       "sha256": null,
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:38.252Z"
+      "ts_utc": "2026-12-17T15:27:07.561Z"
     }
   ],
   "extract": {
@@ -403,7 +403,8 @@
         "mime_type": "multipart/byteranges",
         "size_bytes": 14576,
         "uri": "/msdownload/update/software/secu/2009/07/windows6.0-kb971657-x86_d80725113915f67a2693bd66a9307243fa3f8e2c.psf",
-        "decrypted_tls": false
+        "decrypted_tls": false,
+        "quarantine_encoding": "raw"
       }
     ],
     "packet_count": 227,
@@ -777,7 +778,7 @@
       {
         "event": "tool",
         "step": 1,
-        "ts_utc": "2026-12-17T14:41:38.086598Z",
+        "ts_utc": "2026-12-17T15:27:07.356760Z",
         "tool": "query_alerts",
         "args": {
           "limit": 100
@@ -787,7 +788,7 @@
       },
       {
         "event": "finish",
-        "ts_utc": "2026-12-17T14:41:38.086598Z",
+        "ts_utc": "2026-12-17T15:27:07.357761Z",
         "mode": "off",
         "status": "Tidak ada alert.",
         "verified": 0,
@@ -795,7 +796,7 @@
       }
     ],
     "trace_count": 2,
-    "trace_sha256": "5ec34dc5549201a427b333975344e314abcc86e51a6ae19da6a497fe446fd47a",
+    "trace_sha256": "c0727d28fcac80ab905cf55ad22ff5c7bc545eb74392996b087328925c83a651",
     "inference": []
   },
   "report": {
@@ -897,21 +898,21 @@
       "title": "2. Protect (Verifikasi Rantai SHA-256 RFC 3227)",
       "shell_label": "wb-arya@rg-nfp-app | custody",
       "azure_cmd": "wb verify bench-m57-patents",
-      "local_cmd": "python -m nfp verify --case cases/bench-m57-patents --head 3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+      "local_cmd": "python -m nfp verify --case cases/bench-m57-patents --head b0a3addea18ff7efc48af2b2d7b8f56e0a0294a301c3e659214c93e75566d0ac",
       "output_lines": [
         "Kasus        : cases/bench-m57-patents",
         "Entri log    : 20",
         "Berkas dicek : 17",
-        "Hash akhir   : 3f3a7cfbf72d8cb10f3a907c84db610690540fd6263233a49433b10e8c0d18a6",
+        "Hash akhir   : b0a3addea18ff7efc48af2b2d7b8f56e0a0294a301c3e659214c93e75566d0ac",
         "STATUS       : LULUS (case_closed)",
         "",
         "# --- Tail custody.jsonl ---",
-        "2026-12-17T14:41:38.104Z | artifact_registered  | agent    | agent_trace.jsonl",
-        "2026-12-17T14:41:38.122Z | artifact_registered  | agent    | agent_findings.json",
-        "2026-12-17T14:41:38.231Z | artifact_registered  | report   | timeline.html",
-        "2026-12-17T14:41:38.251Z | artifact_registered  | report   | report.pdf",
-        "2026-12-17T14:41:38.252Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
-        "2026-12-17T14:41:38.252Z | case_closed          | protect  | -"
+        "2026-12-17T15:27:07.379Z | artifact_registered  | agent    | agent_trace.jsonl",
+        "2026-12-17T15:27:07.397Z | artifact_registered  | agent    | agent_findings.json",
+        "2026-12-17T15:27:07.535Z | artifact_registered  | report   | timeline.html",
+        "2026-12-17T15:27:07.558Z | artifact_registered  | report   | report.pdf",
+        "2026-12-17T15:27:07.560Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\benchmarks\\raw\\m57-patents-http.pcap",
+        "2026-12-17T15:27:07.561Z | case_closed          | protect  | -"
       ]
     },
     "extract": {
@@ -959,8 +960,8 @@
         "verified_claims  : 0",
         "rejected_claims  : 0",
         "tool_calls       : 1",
-        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T14:41:38.086598Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 0}",
-        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T14:41:38.086598Z\", \"mode\": \"off\", \"status\": \"Tidak ada alert.\", \"verified\": 0, \"rejected\": 0}"
+        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T15:27:07.356760Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 0}",
+        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T15:27:07.357761Z\", \"mode\": \"off\", \"status\": \"Tidak ada alert.\", \"verified\": 0, \"rejected\": 0}"
       ]
     },
     "quarantine": {

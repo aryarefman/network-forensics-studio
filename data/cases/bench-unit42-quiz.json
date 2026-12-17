@@ -18,7 +18,7 @@
     "status": "LULUS",
     "entries": 22,
     "files_checked": 19,
-    "head": "8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+    "head": "c3d388e7bbdfce2fa5b158bd4aeb098c2b559f290a2043e582790bd21ebbdbfe",
     "problems": [],
     "warnings": [],
     "closed": true,
@@ -28,244 +28,244 @@
     {
       "action": "evidence_registered",
       "detail": "pcap",
-      "entry_hash": "cba9f6fc85777cd63643c7882366beadc3c8ce113674fcdf0c49adb56aebe091",
+      "entry_hash": "328753af533ad3cccf6a598912779fe8d667b400b691b3739024ead09d5f3adb",
       "module": "protect",
       "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
       "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
       "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:36.999Z"
+      "ts_utc": "2026-12-17T15:27:01.720Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "94b7d08a3894776b51cdb7d32a54802218295f88eee40514ea99ad71afafc1a1",
+      "entry_hash": "f8294ae85f4fc2c6b0ade484a7183a4ef84f9a78b47523c1af1f12739acd3e36",
       "module": "collect",
       "path": "working/evidence.pcap",
-      "prev_hash": "801fce2bc28546a16f6b488c47cc82be0913889ab7e47d6760e76d71db36d1ca",
+      "prev_hash": "e72e41ba4a84f96ae7cb1b74589f5a0c4f03b5a32ce9e92c812f24a1288ef6a2",
       "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.024Z"
+      "ts_utc": "2026-12-17T15:27:01.736Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "9dd3f94632e579b3f79da532d6a6eccbdebb2b7337eebaf5722940d5465c1b17",
+      "entry_hash": "9e52fc4f6ed5eaa5a5561f2facf589afd4f8c32559de6e84a20ea65fe2304f94",
       "module": "collect",
       "path": "manifest.json",
-      "prev_hash": "7e57bc2fadb719f31f7999dd1759d1424c2825f123f0f84c4a2fbd794c28cb3c",
+      "prev_hash": "1a6a2a3ff5f2d03fbf16443652a09fd3e636eaf6e72c288fb38d5bca95b055d1",
       "sha256": "5a9911f3bb12618d6e959bc29cd68c7d37d7c19f6e728c4636af3473b15e6596",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.028Z"
+      "ts_utc": "2026-12-17T15:27:01.740Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "5714722a9a2cb3f9ecb69b9518f2c583c59c1591e31edc439f41ad30dab2dd38",
+      "entry_hash": "3f97d48f72c85a8f482609d5cdc0a81dc9bc69f8db9aa840e7735911c8c62aad",
       "module": "extract",
       "path": "zeek/conn.log",
-      "prev_hash": "24250032ad6b03623a9f52da74ca937ab03d6cf4322f5e1b20180b9082b9b304",
+      "prev_hash": "c4183687e07cc011e62711f56b96bba9536c032a411370d6225eedc81d5d2e35",
       "sha256": "16804d959f71bd9cbc3ff55aba5a978a9931bf85d4225534ddb0f0659a279ac4",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.093Z"
+      "ts_utc": "2026-12-17T15:27:01.829Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "c6376f21ba4e392569df0bfd5466fb9135124eb942b7bce3bba0db4d9c8c7460",
+      "entry_hash": "eb439c3c236c716aede5dbd77dab74dc0a77b0d97cc1482c89c7a8e2a55e27f1",
       "module": "extract",
       "path": "zeek/dns.log",
-      "prev_hash": "34ca161c7002df5e955eb214acbbe5ae0633c4434ea92dddcdf77f7d4c1f3595",
+      "prev_hash": "7283d37c818e9f5afadd94c8784f9e7804364bb7df56403a7c20cc989952c2b7",
       "sha256": "adbc198585ab998e8ff88b5d1fd81592da53fdf1510c5c71a69cae0b6e390e32",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.100Z"
+      "ts_utc": "2026-12-17T15:27:01.850Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "a2881bbf8e0a1062ccd770d2b664169353848211762fee29c1858a84257bd890",
+      "entry_hash": "b2582e787b99bb4ba776944a1e5e5ae4bbacf9ca4558504d887170218da77b45",
       "module": "extract",
       "path": "zeek/files.log",
-      "prev_hash": "13d7f79937bc137953d6ba3b3dc48d77641b5d8a5def13ea002e231a358f8975",
+      "prev_hash": "0fc7e5d4f00c5a402080aaf05f57522aeaded93d28af64f2bebc39a0435919ef",
       "sha256": "17fea554eb34c241af7fd14b304089d99e75df0d9dd9b83e650863221d4f5da1",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.103Z"
+      "ts_utc": "2026-12-17T15:27:01.853Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "67fb33a66aae71f703b381b5e24fba080832e2bf3985441479d25e271ac437f9",
+      "entry_hash": "a39c65faa4273fa0e373bdece45302831952578f223bf23514a902747081574a",
       "module": "extract",
       "path": "zeek/http.log",
-      "prev_hash": "f35992fc4ee2f3050fc5460cfd288151ee1ee8031db9b9afda56d09f6a9d48fc",
+      "prev_hash": "a548ef761712dbe9ea47b96ff68d88088c2cb527bcb9d1817e54e672c586d574",
       "sha256": "0abfe2470e3dc3e5e669ec7270782dc971c2f01d18a8fbb3fa93caf92480c8da",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.105Z"
+      "ts_utc": "2026-12-17T15:27:01.856Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "7a7a6c4ad4abeaed1b224dd1ec20df93be15e3f237436bc5eab07b869d645bb4",
+      "entry_hash": "f118fc835d90d586ec4ca39438b1b5bedb39f733e4e9c568105068342156794d",
       "module": "extract",
       "path": "zeek/ssl.log",
-      "prev_hash": "254fb706041c137d1d1e3c33c30650d71c2c67062d896e2bc82e2dbf5384504b",
+      "prev_hash": "9cb10a129122b81aec3ecf59a904a81acee4f92b0c73008cda229f9f99b1194e",
       "sha256": "91fe49070fcac3cc46ca11cb146c22afe66e317b1456dd26526ec8a4c04cc505",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.109Z"
+      "ts_utc": "2026-12-17T15:27:01.858Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "02077bd9db0cd74399dcb1f86e2c50e32a2b5113b0214eb91a2e6dc03334a542",
+      "entry_hash": "1b6ce5fcd32a02ade28d973474d9531d042255dcd08bb626887b6c433cb10533",
       "module": "extract",
       "path": "hosts.json",
-      "prev_hash": "979ed90111fbc3f12a64db16636d264aa398d1561b341ca8f3c00f04d99c34e8",
+      "prev_hash": "b524b8c55cc1179405a1023e5c5d0aa217e7d8cc2563b6a5639b8595bb8c1424",
       "sha256": "f5d511ff2e02341828d1d0a35a02a53db62f8ce0bb6ab70f8a2d900c40077063",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.111Z"
+      "ts_utc": "2026-12-17T15:27:01.861Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "a90fe5f18a307c43ef8fba3997b517b45bba91b02ec511b3e1fe47a12d1573d0",
+      "entry_hash": "03c8ff75179f6ae18abdfd82e3cf7275066bd4248fb0a1f47b593dc0bcc7a281",
       "module": "extract",
       "path": "http_objects/F0jnkd6mv445AQuDVt.bin.quarantine",
-      "prev_hash": "36191419f8a52af2eb101ac3159f72846edf260c78536fa2c10a7f2ecc720895",
+      "prev_hash": "7b5270eea1a1719970f8b2e1c11163bcb691984cfd03329f551920e6364b3d4a",
       "sha256": "5b111ef9f2dbaf8e8870567dc8e2302efe2b0feb9d4ba62ce74c1039ab663523",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.115Z"
+      "ts_utc": "2026-12-17T15:27:01.862Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "4a3886b6de779658c9bb34f8bb227eb1e57408e08547ffc22b658f4f6b556ca2",
+      "entry_hash": "91c96643ddd59746599001deee49751c37c64a7e9a7ec7eae564b818793c7e71",
       "module": "extract",
       "path": "http_objects/F29qFCNtHpw4eYQW52.bin.quarantine",
-      "prev_hash": "0a2d46309a0b896de6db1ed1442da6649b233798d12a700cb9df5114f50bf3e7",
+      "prev_hash": "7ad03122f3ea02d30dd650b679acb7cf4701432c3d21a9013aa565b1dc81ee41",
       "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.117Z"
+      "ts_utc": "2026-12-17T15:27:01.864Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "87ba3a94addbfb642c240874e448a4f35534c1c0e81308410fcede16dbb1e1f0",
+      "entry_hash": "57404ab702236c530ed637a61ff303a9b562863f201121bcdc3212022ab65a71",
       "module": "extract",
       "path": "http_objects/FsPKI29vp9kC1rPj4Q.bin.quarantine",
-      "prev_hash": "8d3fe677580818e3c550638c8c1d61c60fc4cb341da46c76a802502b044412ab",
+      "prev_hash": "d45d2270004e1a60e70c059e0a50c3341ec7bc434a4ec9ae05b057a488c96285",
       "sha256": "abc074e8c11608e0b0accd67106b0f4c91b7056d0756227fba77ec0eda248612",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.119Z"
+      "ts_utc": "2026-12-17T15:27:01.865Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "0f9135411758664b5a60f88114d909807ab3b4a426699dfb25445fd8485c622c",
+      "entry_hash": "732a97698b62a3b355dbae01f9d3b61cca7d4eb32a143438e36a9978c8c929a5",
       "module": "extract",
       "path": "http_objects/index.json",
-      "prev_hash": "35eb4733075d1e8b926f721a1a7f2bf02fc4765540b9145abcecc710ec979b3f",
-      "sha256": "ea36251310411cac67a5806e291164c8e08fdcc8fdbdb919e82d005d798889b1",
+      "prev_hash": "f90267ed99d983829f87501079fc3561a10cdcde0db352fb03c96a24e71b6adb",
+      "sha256": "8dcf6c75d0db04296a077ce5f64cdf004c85c003d38b933c972ee92dff4e8411",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.122Z"
+      "ts_utc": "2026-12-17T15:27:01.870Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "36323e2fe65c6f84f1783f17dbc667b90cc3e1dc2b8b7d9edc90d5a9f413ef98",
+      "entry_hash": "5c946699379597acd8106ca8d346343e10f140e88bb4e9ab56bafe3ffb1aede0",
       "module": "extract",
       "path": "packets.sqlite",
-      "prev_hash": "5780e746e581d0d3d26ed2d3d049620a6836607e615d1ca9061d9a349cea503e",
+      "prev_hash": "53b6a88f735ed6d7aac09f86976055094d9f93bf728e9ab0aa6547661b74ef60",
       "sha256": "535226288f766993569c5d3439ec07a7e97a0fd07a2c02a93db1735aaacdca93",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.125Z"
+      "ts_utc": "2026-12-17T15:27:01.874Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "0cced1bfef3a40f8d1d6b6b745ed4ade5bd5939256ab5dee452047871b830b42",
+      "entry_hash": "e0e25edad58c01811b3fbe7aed50337db1030106945e029c231ad35616fdb8df",
       "module": "extract",
       "path": "manifest.json",
-      "prev_hash": "d6d53b685dd8ea8278ce82c09e7d1ea553ae0b1f36bbb7a36529f2e49c7b5d20",
+      "prev_hash": "1c801e12a0ea7c07801c882686558e65d5251a1d0f5b5f6eba2768b180ca5667",
       "sha256": "ecbac62d00cfb9187cba3aed7cfcc286252bfc6e54b6d4853ffd21a9d39d4d6a",
       "tool": "python-fallback",
-      "ts_utc": "2026-12-17T14:41:37.127Z"
+      "ts_utc": "2026-12-17T15:27:01.877Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "7a05a4f84fc45d9ca6711c001060e512e1db6643a5202e8c2a7ea49f981cac64",
+      "entry_hash": "4a32427dd9cd4bc878b3f7bc1d1106a2253ac719e6cd1de9f860e4a4db4a13f7",
       "module": "detect",
       "path": "alerts.json",
-      "prev_hash": "f1f6a26c87be6c5045a234630058052ae281622a87260da84fabe80b1a499270",
+      "prev_hash": "df725b99c3f62a351d12d432ea7c7a2b1300331bba3a40fef1c49162606560e7",
       "sha256": "df4dbdafc8a3925b010e5232174e5fbef26107a5d3512e8e10050af4a6105980",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.139Z"
+      "ts_utc": "2026-12-17T15:27:01.888Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "3083e33e0d1b6ac45f3325e4051b56d27099f42a6c5808b7a496c72d5ad32964",
+      "entry_hash": "0d1e90214a7e3e7d7199bd82785f81e190253d1b478af45bba36899194935666",
       "module": "agent",
       "path": "agent_trace.jsonl",
-      "prev_hash": "43d1335289b7cc20a7957e3543e600624b1f57d814d2440f75cd5d555bb73be0",
-      "sha256": "699df8abdc992b343fc9d873d913e0a61aa411d33068307910f55b92f3edff35",
+      "prev_hash": "6d2af49ef47b1aa8198d403ae1256c186e5291de1c241dcea10b935339c4648d",
+      "sha256": "f689561b04fdf83791c248fb2f04e2fd85c9224e6d2a5a0fdba6b04f5b65f9d0",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.195Z"
+      "ts_utc": "2026-12-17T15:27:01.928Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "b36bd43870218f2bdeda17d0872775b7fd8727496c8a4e90e5eaef290d1d8a27",
+      "entry_hash": "dd5ce0318e8e4efb9f653f6cacc1186d5e9ef62420862a1ead75d5c3e8fab463",
       "module": "agent",
       "path": "agent_findings.json",
-      "prev_hash": "49d79c675f411290e5c7c5806c9e26791e9987d05ff92dd55882d34a5daa83c5",
-      "sha256": "f74c6fc7c3dcd414367d11f2da26ca83bc6fe1d5884eff51187b0c1e7681913d",
+      "prev_hash": "4bf3d46463fba16edd48a252bbf09831134813ecffc5099af9034b28cbeb17a6",
+      "sha256": "02713a6aae596db8e5d87d77f14f4e23e7e940b8e08d8c796810a3346c2027b6",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.212Z"
+      "ts_utc": "2026-12-17T15:27:01.935Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "9a451ecf42a4127ecf90be4ab019d04c5f6497b97d91f9194448ff5cbeaadc68",
+      "entry_hash": "7497885a490022f11bb2a2eaf718bfcd32f75d25728dac8cae888097e281bc77",
       "module": "report",
       "path": "timeline.html",
-      "prev_hash": "4c41bef0cfc0a38df7618e2112ac75c58cdf5fc5c22ec6613449a679d8294c36",
-      "sha256": "34fafffb2d892265646024ea43f3c6b4f5b17e39d1b41713960d880ef0dd8863",
+      "prev_hash": "acdbe9383690f2854d7bd0c429f0af2131b274b09a2c73131a432af053facb86",
+      "sha256": "c300961b832e8d683136bbb68fa678fe21ab665f293b04040ce66fe02ca572db",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.454Z"
+      "ts_utc": "2026-12-17T15:27:02.163Z"
     },
     {
       "action": "artifact_registered",
       "detail": null,
-      "entry_hash": "f254e479861b37754b462ee0797ad8f8001a75b52b7434ec88644b2ab8e9d109",
+      "entry_hash": "6b93b5e59940b0c61714704b1f294a03bdbfc00c2537c970da014f993dfb0606",
       "module": "report",
       "path": "report.pdf",
-      "prev_hash": "26cf6fa03a8f60352e2564a8fc49eb2847b839bd5636bbee6f453e52bd7b2893",
-      "sha256": "7fddd9d787d7091fcd18c6315a0067ca1c334dd9b045f391e19ca56f179ba491",
+      "prev_hash": "e892fbb336ef24a30015b592d4b9f6127326fc588390f3208987addd2f20fc8c",
+      "sha256": "dbd6e2ed88d81e78103923c4a19de930ff2f39f8d923fcbb670b46f9212b51d0",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.465Z"
+      "ts_utc": "2026-12-17T15:27:02.190Z"
     },
     {
       "action": "evidence_rechecked",
       "detail": null,
-      "entry_hash": "077455eeee6c26e910a8f6dfe387c428ddca84b7f1c5477531400d8e7424b246",
+      "entry_hash": "9281e409c90352b6b6085066913a9accbe10a64a34830805bcbec4dcc6de4213",
       "module": "protect",
       "path": "<workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
-      "prev_hash": "aa0679e8905fde896596ac2911cc387fd92dd08cebf740321b9712f896ce9b04",
+      "prev_hash": "a6704543e978aaa0fdb4d15268fcc66bf5c325b8c1d99781271991bad0ef763a",
       "sha256": "7349b0cab7fbc605f31dd7db95748a23b16b3fc2f5d370a7afb3e99cd9f17c8e",
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.469Z"
+      "ts_utc": "2026-12-17T15:27:02.193Z"
     },
     {
       "action": "case_closed",
       "detail": null,
-      "entry_hash": "e8197b879930595af707094114ebf4b4b023d36f4aa4af535b38e50a13de03e4",
+      "entry_hash": "9b9a6e0dd047e87b7020de8c3c98afc1bb1e119b400ddc79e347394a3a73d023",
       "module": "protect",
       "path": null,
-      "prev_hash": "6a72d86a28e44b9e83ecd0f84fd13d6448ebb7fd4a6fc64c2256e46a4fc47cc9",
+      "prev_hash": "13d7d68463f3bade880c8331821afc86cf1b879a23ca3e40dd8294fbad7f92a3",
       "sha256": null,
       "tool": null,
-      "ts_utc": "2026-12-17T14:41:37.470Z"
+      "ts_utc": "2026-12-17T15:27:02.195Z"
     }
   ],
   "extract": {
@@ -843,7 +843,8 @@
         "mime_type": "text/html",
         "size_bytes": 14,
         "uri": "/?status=start&av=Windows%20Defender",
-        "decrypted_tls": false
+        "decrypted_tls": false,
+        "quarantine_encoding": "raw"
       },
       {
         "zeek_uid": "C8wcFmYgkwta9B7P57",
@@ -853,7 +854,8 @@
         "mime_type": "text/html",
         "size_bytes": 14,
         "uri": "/?status=install",
-        "decrypted_tls": false
+        "decrypted_tls": false,
+        "quarantine_encoding": "raw"
       },
       {
         "zeek_uid": "CxeCMYh3TycUf27Em5",
@@ -863,7 +865,8 @@
         "mime_type": "text/html",
         "size_bytes": 169,
         "uri": "/data/czx.jpg",
-        "decrypted_tls": false
+        "decrypted_tls": false,
+        "quarantine_encoding": "raw"
       }
     ],
     "packet_count": 2491,
@@ -1369,7 +1372,7 @@
       {
         "event": "tool",
         "step": 1,
-        "ts_utc": "2026-12-17T14:41:37.165830Z",
+        "ts_utc": "2026-12-17T15:27:01.902628Z",
         "tool": "query_alerts",
         "args": {
           "limit": 100
@@ -1379,7 +1382,7 @@
       },
       {
         "event": "finish",
-        "ts_utc": "2026-12-17T14:41:37.176613Z",
+        "ts_utc": "2026-12-17T15:27:01.910836Z",
         "mode": "off",
         "status": "ok",
         "verified": 2,
@@ -1387,7 +1390,7 @@
       }
     ],
     "trace_count": 2,
-    "trace_sha256": "699df8abdc992b343fc9d873d913e0a61aa411d33068307910f55b92f3edff35",
+    "trace_sha256": "f689561b04fdf83791c248fb2f04e2fd85c9224e6d2a5a0fdba6b04f5b65f9d0",
     "inference": []
   },
   "report": {
@@ -1489,21 +1492,21 @@
       "title": "2. Protect (Verifikasi Rantai SHA-256 RFC 3227)",
       "shell_label": "wb-arya@rg-nfp-app | custody",
       "azure_cmd": "wb verify bench-unit42-quiz",
-      "local_cmd": "python -m nfp verify --case cases/bench-unit42-quiz --head 8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+      "local_cmd": "python -m nfp verify --case cases/bench-unit42-quiz --head c3d388e7bbdfce2fa5b158bd4aeb098c2b559f290a2043e582790bd21ebbdbfe",
       "output_lines": [
         "Kasus        : cases/bench-unit42-quiz",
         "Entri log    : 22",
         "Berkas dicek : 19",
-        "Hash akhir   : 8fba678c71369574f33ad390bc3700f6bebfe950109dd833c617886d96157f81",
+        "Hash akhir   : c3d388e7bbdfce2fa5b158bd4aeb098c2b559f290a2043e582790bd21ebbdbfe",
         "STATUS       : LULUS (case_closed)",
         "",
         "# --- Tail custody.jsonl ---",
-        "2026-12-17T14:41:37.195Z | artifact_registered  | agent    | agent_trace.jsonl",
-        "2026-12-17T14:41:37.212Z | artifact_registered  | agent    | agent_findings.json",
-        "2026-12-17T14:41:37.454Z | artifact_registered  | report   | timeline.html",
-        "2026-12-17T14:41:37.465Z | artifact_registered  | report   | report.pdf",
-        "2026-12-17T14:41:37.469Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
-        "2026-12-17T14:41:37.470Z | case_closed          | protect  | -"
+        "2026-12-17T15:27:01.928Z | artifact_registered  | agent    | agent_trace.jsonl",
+        "2026-12-17T15:27:01.935Z | artifact_registered  | agent    | agent_findings.json",
+        "2026-12-17T15:27:02.163Z | artifact_registered  | report   | timeline.html",
+        "2026-12-17T15:27:02.190Z | artifact_registered  | report   | report.pdf",
+        "2026-12-17T15:27:02.193Z | evidence_rechecked   | protect  | <workspace>/network-forensics-fp-kelompok3-fordig\\cases\\unit42-5b\\2023-07-Unit42-Wireshark-quiz.pcap",
+        "2026-12-17T15:27:02.195Z | case_closed          | protect  | -"
       ]
     },
     "extract": {
@@ -1552,8 +1555,8 @@
         "verified_claims  : 2",
         "rejected_claims  : 0",
         "tool_calls       : 1",
-        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T14:41:37.165830Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 2}",
-        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T14:41:37.176613Z\", \"mode\": \"off\", \"status\": \"ok\", \"verified\": 2, \"rejected\": 0}"
+        "{\"event\": \"tool\", \"step\": 1, \"ts_utc\": \"2026-12-17T15:27:01.902628Z\", \"tool\": \"query_alerts\", \"args\": {\"limit\": 100}, \"status\": \"ok\", \"count\": 2}",
+        "{\"event\": \"finish\", \"ts_utc\": \"2026-12-17T15:27:01.910836Z\", \"mode\": \"off\", \"status\": \"ok\", \"verified\": 2, \"rejected\": 0}"
       ]
     },
     "quarantine": {

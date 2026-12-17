@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Linimasa bench-heartbleed-cve2014</title>
+<title>Linimasa bench-exe-as-png</title>
 <style>
 :root {
   color-scheme: light;
@@ -78,16 +78,16 @@ tr:target td { background: #e9f2fd; }
 </head>
 <body>
 <main>
-<h1>Linimasa serangan: bench-heartbleed-cve2014</h1>
-<div class="sub">Semua waktu dalam UTC. WIB (UTC+7) hanya keterangan tambahan. Dasbor dibuat 2026-12-17 14:41:38 UTC.</div>
+<h1>Linimasa serangan: bench-exe-as-png</h1>
+<div class="sub">Semua waktu dalam UTC. WIB (UTC+7) hanya keterangan tambahan. Dasbor dibuat 2026-12-17 15:27:03 UTC.</div>
 
 <section class="status lulus">
   <strong>Integritas bukti: LULUS</strong>
   <div class="sub">Diperiksa saat dasbor dibuat. Untuk memeriksa ulang: <code>python -m nfp verify</code></div>
   <dl>
-    <dt>Bukti (pcap)</dt><dd>cve-2014-0160-heartbleed.pcap<br><code>SHA-256 28d84e46e16c98912be736eafb930931159539982428b261ec91a86fd6de1775</code></dd>
-    <dt>Format</dt><dd>pcap, 23 paket (python-fallback)</dd>
-    <dt>Rentang rekaman</dt><dd>2014-04-08T16:11:26.684044Z sampai 2014-04-08T16:11:34.237946Z</dd>
+    <dt>Bukti (pcap)</dt><dd>ndpi-exe_download_as_png.pcap<br><code>SHA-256 e6ec75b729e395f31e0dba4ada976b173c3382e098be3785047a1c193a27ab29</code></dd>
+    <dt>Format</dt><dd>pcap, 100 paket (python-fallback)</dd>
+    <dt>Rentang rekaman</dt><dd>2019-09-25T18:08:23.040298Z sampai 2019-09-25T18:08:24.944721Z</dd>
     <dt>TLS key log</dt><dd>tidak ada</dd>
   </dl>
 </section>
@@ -95,12 +95,12 @@ tr:target td { background: #e9f2fd; }
 <div class="filters">
   <label>Jenis alert
     <select id="f-type"><option value="">Semua</option>
-<option value="tls_anomaly">Anomali TLS</option>    </select></label>
+<option value="http_c2">Komunikasi C2 / Staging HTTP</option><option value="executable_download">Unduhan berkas eksekusi</option>    </select></label>
   <label>Host
     <select id="f-host"><option value="">Semua</option>
-<option value="162.219.2.166">162.219.2.166</option><option value="173.203.79.216">173.203.79.216</option>    </select></label>
+<option value="10.9.25.101">10.9.25.101</option><option value="185.98.87.185">185.98.87.185</option>    </select></label>
   <button type="button" id="f-reset">Hapus filter</button>
-  <span class="sub" id="f-count" aria-live="polite">1 dari 1 alert</span>
+  <span class="sub" id="f-count" aria-live="polite">2 dari 2 alert</span>
 </div>
 
 <section>
@@ -108,18 +108,28 @@ tr:target td { background: #e9f2fd; }
   <div class="legend">
 <span><i class="key critical"></i>critical</span><span><i class="key high"></i>high</span><span><i class="key medium"></i>medium</span><span><i class="key low"></i>low</span>  </div>
   <div class="chart">
-    <div class="lane-label">Anomali TLS</div>
+    <div class="lane-label">Komunikasi C2 / Staging HTTP</div>
     <div class="lane" style="height:40px">
-<div class="gridline" style="left:21.23%"></div><div class="gridline" style="left:44.611%"></div><div class="gridline" style="left:67.992%"></div><div class="gridline" style="left:91.373%"></div>      <a class="mark" href="#a1" data-type="tls_anomaly" data-hosts="[&#34;173.203.79.216&#34;, &#34;162.219.2.166&#34;]"
-         style="left:5.845%;width:calc(88.309% + 12px);top:8px"
-         aria-label="2014-04-08 16:11:26 sampai 2014-04-08 16:11:34 UTC. Anomali TLS, medium. 173.203.79.216 ke 162.219.2.166:443"
-         data-tip="2014-04-08 16:11:26 UTC
-sampai 2014-04-08 16:11:34 UTC
-Anomali TLS (medium)
-173.203.79.216 → 162.219.2.166:443"><i class="medium"></i></a>
+<div class="gridline" style="left:15.828%"></div><div class="gridline" style="left:50.258%"></div><div class="gridline" style="left:84.688%"></div>      <a class="mark" href="#a1" data-type="http_c2" data-hosts="[&#34;10.9.25.101&#34;, &#34;185.98.87.185&#34;]"
+         style="left:17.215%;width:calc(65.57% + 12px);top:8px"
+         aria-label="2019-09-25 18:08:23 sampai 2019-09-25 18:08:24 UTC. Komunikasi C2 / Staging HTTP, high. 10.9.25.101 ke 185.98.87.185:80"
+         data-tip="2019-09-25 18:08:23 UTC
+sampai 2019-09-25 18:08:24 UTC
+Komunikasi C2 / Staging HTTP (high)
+10.9.25.101 → 185.98.87.185:80"><i class="high"></i></a>
+    </div>
+    <div class="lane-label">Unduhan berkas eksekusi</div>
+    <div class="lane" style="height:40px">
+<div class="gridline" style="left:15.828%"></div><div class="gridline" style="left:50.258%"></div><div class="gridline" style="left:84.688%"></div>      <a class="mark" href="#a2" data-type="executable_download" data-hosts="[&#34;10.9.25.101&#34;, &#34;185.98.87.185&#34;]"
+         style="left:17.215%;width:calc(65.57% + 12px);top:8px"
+         aria-label="2019-09-25 18:08:23 sampai 2019-09-25 18:08:24 UTC. Unduhan berkas eksekusi, high. 10.9.25.101 ke 185.98.87.185:80"
+         data-tip="2019-09-25 18:08:23 UTC
+sampai 2019-09-25 18:08:24 UTC
+Unduhan berkas eksekusi (high)
+10.9.25.101 → 185.98.87.185:80"><i class="high"></i></a>
     </div>
     <div></div>
-    <div class="axis"><span style="left:21.23%">16:11:28</span><span style="left:44.611%">16:11:30</span><span style="left:67.992%">16:11:32</span><span style="left:91.373%">16:11:34</span></div>
+    <div class="axis"><span style="left:15.828%">18:08:23</span><span style="left:50.258%">18:08:24</span><span style="left:84.688%">18:08:25</span></div>
   </div>
 </section>
 
@@ -128,17 +138,29 @@ Anomali TLS (medium)
   <div class="scroll"><table>
     <thead><tr><th>Waktu</th><th>Temuan</th><th>Host</th><th>Alasan</th><th>Bukti paket</th></tr></thead>
     <tbody>
-    <tr id="a1" data-type="tls_anomaly" data-hosts="[&#34;173.203.79.216&#34;, &#34;162.219.2.166&#34;]">
-      <td class="time">2014-04-08 16:11:26 UTC
-<br>sampai 2014-04-08 16:11:34        <div class="sub">2014-04-08 23:11:26 WIB</div></td>
-      <td><b>Anomali TLS</b>
-        <div><i class="key medium"></i>medium, skor 45</div>
-        <div class="sub">A-0001</div></td>
-      <td class="host">173.203.79.216<br>→ 162.219.2.166:443</td>
-      <td><ul><li>SNI kosong</li></ul></td>
+    <tr id="a1" data-type="http_c2" data-hosts="[&#34;10.9.25.101&#34;, &#34;185.98.87.185&#34;]">
+      <td class="time">2019-09-25 18:08:23 UTC
+<br>sampai 2019-09-25 18:08:24        <div class="sub">2019-09-26 01:08:23 WIB</div></td>
+      <td><b>Komunikasi C2 / Staging HTTP</b>
+        <div><i class="key high"></i>high, skor 82</div>
+        <div class="sub">A-0001 · T1071.001 · T1105 · T1036</div></td>
+      <td class="host">10.9.25.101<br>→ 185.98.87.185:80</td>
+      <td><ul><li>HTTP GET langsung ke IP eksternal 185.98.87.185 (URI /tablone.png, User-Agent WinHTTP loader/1.0)</li><li>unduhan berkamuflase ekstensi media/dokumen ke 185.98.87.185/tablone.png (MIME respons application/x-dosexec)</li></ul></td>
       <td class="proof">
-<code>frame.number in {1..23}</code><button type="button" class="copy">Salin filter Wireshark</button>
-        <div class="sub">uid Zeek: CswYFu0QaBNA28nLi4</div></td>
+<code>frame.number in {1..100}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: Cb4BGPCVXP3iz8Xsbm</div></td>
+    </tr>
+    <tr id="a2" data-type="executable_download" data-hosts="[&#34;10.9.25.101&#34;, &#34;185.98.87.185&#34;]">
+      <td class="time">2019-09-25 18:08:23 UTC
+<br>sampai 2019-09-25 18:08:24        <div class="sub">2019-09-26 01:08:23 WIB</div></td>
+      <td><b>Unduhan berkas eksekusi</b>
+        <div><i class="key high"></i>high, skor 80</div>
+        <div class="sub">A-0002 · T1105</div></td>
+      <td class="host">10.9.25.101<br>→ 185.98.87.185:80</td>
+      <td><ul><li>unduhan eksekusi terdeteksi (MIME application/x-dosexec, berkas tablone.png)</li><li>SHA-256 objek: c36f2252831c61b6713b5420155c5705d1b63901e390ec9b941f8571857395d3</li></ul></td>
+      <td class="proof">
+<code>frame.number in {1..100}</code><button type="button" class="copy">Salin filter Wireshark</button>
+        <div class="sub">uid Zeek: Cb4BGPCVXP3iz8Xsbm</div></td>
     </tr>
     </tbody>
   </table></div>
@@ -149,14 +171,14 @@ Anomali TLS (medium)
   <div class="scroll"><table>
     <thead><tr><th>IP</th><th>Nama host</th><th>MAC</th><th>Peran</th><th>Alert</th><th>User-Agent</th></tr></thead>
     <tbody>
-    <tr data-host="162.219.2.166">
-      <td>162.219.2.166</td>
-      <td>-</td><td>00:50:56:89:6e:44</td><td>external</td><td>1</td>
-      <td>-</td>
+    <tr data-host="10.9.25.101">
+      <td>10.9.25.101<div class="sub">muncul di alert</div></td>
+      <td>-</td><td>00:08:02:1c:47:ae</td><td>local_host</td><td>2</td>
+      <td><div>WinHTTP loader/1.0</div></td>
     </tr>
-    <tr data-host="173.203.79.216">
-      <td>173.203.79.216</td>
-      <td>-</td><td>00:15:17:36:89:69</td><td>external</td><td>1</td>
+    <tr data-host="185.98.87.185">
+      <td>185.98.87.185</td>
+      <td>-</td><td>20:e5:2a:b6:93:f1</td><td>external</td><td>2</td>
       <td>-</td>
     </tr>
     </tbody>
@@ -168,11 +190,17 @@ Anomali TLS (medium)
   <div class="finding-meta">
     <span class="badge">Triase berbasis aturan luring (mode=off)</span>
   </div>
-  <p class="sub">Menampilkan 1 klaim terverifikasi dari 1 klaim.</p>
+  <p class="sub">Menampilkan 2 klaim terverifikasi dari 2 klaim.</p>
   <article class="finding-card">
-    <h3>Observasi TLS</h3>
-    <p>2014-04-08T16:11:26.684044Z | Indikasi anomali TLS pada koneksi dari 173.203.79.216 ke 162.219.2.166.</p>
-    <div class="sub">Sitasi: <code>A-0001, CswYFu0QaBNA28nLi4, frame 1, 173.203.79.216, 162.219.2.166</code></div>
+    <h3>Command and Control <span class="badge">T1071.001</span> <span class="badge">T1105</span> <span class="badge">T1036</span></h3>
+    <p>2019-09-25T18:08:23.040298Z | Indikasi komunikasi C2 / staging HTTP pada koneksi dari 10.9.25.101 ke 185.98.87.185. Domain pada UID ini: 185.98.87.185. SHA-256 pada UID ini: c36f2252831c61b6713b5420155c5705d1b63901e390ec9b941f8571857395d3.</p>
+    <div class="sub">Sitasi: <code>A-0001, Cb4BGPCVXP3iz8Xsbm, frame 1, 10.9.25.101, 185.98.87.185, 185.98.87.185, c36f2252831c61b6713b5420155c5705d1b63901e390ec9b941f8571857395d3</code></div>
+    <div class="finding-meta"><code>frame.number in {1}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
+  </article>
+  <article class="finding-card">
+    <h3>Command and Control <span class="badge">T1105</span></h3>
+    <p>2019-09-25T18:08:23.040298Z | Indikasi unduhan berkas eksekusi pada koneksi dari 10.9.25.101 ke 185.98.87.185. Domain pada UID ini: 185.98.87.185. SHA-256 pada UID ini: c36f2252831c61b6713b5420155c5705d1b63901e390ec9b941f8571857395d3. Koneksi Zeek sama dengan A-0001 (0 detik sebelumnya).</p>
+    <div class="sub">Sitasi: <code>A-0002, Cb4BGPCVXP3iz8Xsbm, frame 1, 10.9.25.101, 185.98.87.185, 185.98.87.185, c36f2252831c61b6713b5420155c5705d1b63901e390ec9b941f8571857395d3, A-0001</code></div>
     <div class="finding-meta"><code>frame.number in {1}</code><button type="button" class="copy">Salin filter Wireshark</button></div>
   </article>
 </section>
